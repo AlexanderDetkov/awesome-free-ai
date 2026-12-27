@@ -22,7 +22,7 @@
 ## 收据
 
 ```text
-AWESOME FREE AI                           2026-12-26
+AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
  96  大模型 API                                $0.00
  20  聊天应用                                  $0.00
@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-26
  10  网关与路由                                $0.00
 ----------------------------------------------------
 303  项服务，均有来源
-287  已人工核验
+288  已人工核验
 合计                                           $0.00
 ```
 
@@ -441,7 +441,7 @@ npm install -g 9routerx && 9routerx
 
 ## 智能体与自动化
 
-用于构建智能体和 AI 工作流的开源工具。 24 项服务，22 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
+用于构建智能体和 AI 工作流的开源工具。 24 项服务，23 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
@@ -457,6 +457,7 @@ npm install -g 9routerx && 9routerx
 | [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/) | Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. | CC-BY-4.0 | 2026-12-20 |
 | [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/) | 4,000 free search queries for new users. |  | 2026-12-18 |
+| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 2026-12-26 |
 | [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
 | [Nimble](https://awesome-free-ai.yanstd.dev/s/nimble/) | Web search and data APIs for agents with 5,000 free requests a month. |  | 2026-12-22 |
 | [OCR.Space](https://awesome-free-ai.yanstd.dev/s/ocr-space/) | Free OCR API key with 500 requests per day per IP address. |  | 2026-12-18 |
@@ -468,7 +469,6 @@ npm install -g 9routerx && 9routerx
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | 尚未 |
-| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 不可用 |
 
 <a id="hosting"></a>
 
@@ -552,4 +552,4 @@ npm install -g 9routerx && 9routerx
 
 数据：[CC0-1.0](data/LICENSE)。代码：[MIT](LICENSE)。
 
-<sub>更新于: 2026-12-26</sub>
+<sub>更新于: 2026-12-27</sub>

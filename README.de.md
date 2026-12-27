@@ -22,7 +22,7 @@ Jeder kostenlose KI-Dienst in einer Liste: kostenlose LLM-APIs, KI-Chat-Apps, Co
 ## Der Beleg
 
 ```text
-AWESOME FREE AI                           2026-12-26
+AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
  96  LLM-APIs                                  $0.00
  20  Chat-Apps                                 $0.00
@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-26
  10  Gateways und Router                       $0.00
 ----------------------------------------------------
 303  Dienste, jeder mit Quelle
-287  von Menschen geprüft
+288  von Menschen geprüft
 GESAMT                                         $0.00
 ```
 
@@ -441,7 +441,7 @@ Kostenlose Tools, um offene Modelle auf dem eigenen Rechner auszuführen. 11 Die
 
 ## Agenten und Automatisierung
 
-Open-Source-Baukästen für Agenten und KI-Workflows. 24 Dienste. 22 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/agents/).
+Open-Source-Baukästen für Agenten und KI-Workflows. 24 Dienste. 23 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Dienst | Was kostenlos ist | Lizenz | Geprüft |
 | --- | --- | --- | --- |
@@ -457,6 +457,7 @@ Open-Source-Baukästen für Agenten und KI-Workflows. 24 Dienste. 22 von Mensche
 | [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/) | Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. | CC-BY-4.0 | 2026-12-20 |
 | [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/) | 4,000 free search queries for new users. |  | 2026-12-18 |
+| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 2026-12-26 |
 | [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
 | [Nimble](https://awesome-free-ai.yanstd.dev/s/nimble/) | Web search and data APIs for agents with 5,000 free requests a month. |  | 2026-12-22 |
 | [OCR.Space](https://awesome-free-ai.yanstd.dev/s/ocr-space/) | Free OCR API key with 500 requests per day per IP address. |  | 2026-12-18 |
@@ -468,7 +469,6 @@ Open-Source-Baukästen für Agenten und KI-Workflows. 24 Dienste. 22 von Mensche
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | noch nicht |
-| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | down |
 
 <a id="hosting"></a>
 
@@ -552,4 +552,4 @@ Bitte missbrauche kostenlose Kontingente nicht, sonst entfernen Anbieter sie. Li
 
 Daten: [CC0-1.0](data/LICENSE). Code: [MIT](LICENSE).
 
-<sub>Aktualisiert: 2026-12-26</sub>
+<sub>Aktualisiert: 2026-12-27</sub>
