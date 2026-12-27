@@ -26,20 +26,20 @@ AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
  96  大模型 API                                $0.00
  20  聊天应用                                  $0.00
- 36  编程智能体与 IDE                          $0.00
+ 38  编程智能体与 IDE                          $0.00
  23  图像生成                                  $0.00
- 16  视频生成                                  $0.00
+ 17  视频生成                                  $0.00
  23  音频                                      $0.00
  15  向量与 RAG                                $0.00
   6  GPU 与笔记本                              $0.00
  16  赠金计划                                  $0.00
  11  本地运行模型                              $0.00
- 24  智能体与自动化                            $0.00
+ 25  智能体与自动化                            $0.00
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-303  项服务，均有来源
-288  已人工核验
+307  项服务，均有来源
+290  已人工核验
 合计                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-27
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 303 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 307 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -223,7 +223,7 @@ npm install -g 9routerx && 9routerx
 
 ## 编程智能体与 IDE
 
-提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。 36 项服务，34 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/coding/).
+提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。 38 项服务，35 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/coding/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -258,11 +258,13 @@ npm install -g 9routerx && 9routerx
 | [TestMu AI](https://awesome-free-ai.yanstd.dev/s/testmu/) | AI agent testing platform with a free plan and free OSS licenses. | Free: 500 credits once; OSS: unlimited free testing licenses | 无需银行卡 | 2026-12-22 |
 | [Trae](https://awesome-free-ai.yanstd.dev/s/trae/) | AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month. | Free: one-time usage allowance that does not reset monthly | 未说明 | 2026-12-16 |
 | [v0 by Vercel](https://awesome-free-ai.yanstd.dev/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | 未说明 | 2026-12-16 |
+| [Vortex by Mergestorm](https://awesome-free-ai.yanstd.dev/s/vortex/) | AI pull request review for GitHub with 40 free credits a month on public repos. | 40 credits/month (public reviews + Cyclone); private: 25-credit trial 14 days, then 10/month; 100 Surge CI minutes | 无需银行卡 | 2026-12-27 |
 | [Warp](https://awesome-free-ai.yanstd.dev/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | 未公布 | 未说明 | 2026-12-16 |
 | [What the Diff](https://awesome-free-ai.yanstd.dev/s/what-the-diff/) | AI pull-request descriptions and refactoring with 25,000 free tokens a month. | 25,000 tokens/month (~10 PRs); free plan rate limited | 无需银行卡 | 2026-12-22 |
 | [Windsurf Free](https://awesome-free-ai.yanstd.dev/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | 未说明 | 2026-12-16 |
 | [A7s Builder](https://awesome-free-ai.yanstd.dev/s/a7s-builder/) | MIT 开源全栈 AI 应用生成器与 Cloudflare Workers SaaS 脚手架，搭配自有编程智能体与模型密钥免费使用。 | 未公布 |  | 尚未 |
 | [Mel](https://awesome-free-ai.yanstd.dev/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | 无需银行卡 | 尚未 |
+| [Orbi](https://awesome-free-ai.yanstd.dev/s/orbi/) | Open-source software delivery system for GitHub: label an Issue, get a tested, independently reviewed, merged PR; free to self-host. | 未公布 |  | 尚未 |
 
 <a id="image"></a>
 
@@ -300,13 +302,14 @@ npm install -g 9routerx && 9routerx
 
 ## 视频生成
 
-每日或每月免费视频额度、一次性试用和开源模型。 16 项服务，16 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
+每日或每月免费视频额度、一次性试用和开源模型。 17 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
 | [Adobe Express](https://awesome-free-ai.yanstd.dev/s/adobe-express-video/) | AI video editing and generation in Adobe Express; the free plan includes limited AI credits. | Free plan: limited generative AI credits and assets; no credit card | 未说明 | 2026-12-16 |
 | [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/) | 浏览器端 AI 视频切片工具，支持 YouTube、Twitch 录播与本地上传生成带字幕 9:16 竖屏短片，提供免登录预览与新账号 15 分钟免费额度。 | Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available | 无需银行卡 | 2026-12-26 |
 | [Dreamina video](https://awesome-free-ai.yanstd.dev/s/dreamina-video/) | Free daily credits for AI image and video generation; no upfront payment. | 未公布 | 未说明 | 2026-12-16 |
+| [Everpop](https://awesome-free-ai.yanstd.dev/s/everpop/) | AI video clipping that turns uploaded long videos and podcasts into captioned Shorts and Reels, with a free first video and one free video each month. | First video free (no card); then 1 free video/month with a small mark; free public Shorts checker at /verify | 无需银行卡 | 2026-12-26 |
 | [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | 未公布 | 未说明 | 2026-12-16 |
 | [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | 未说明 | 2026-12-16 |
 | [Headbop Maker](https://awesome-free-ai.yanstd.dev/s/headbop-maker/) | Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up. | 1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account | 无需注册 | 2026-12-26 |
@@ -441,7 +444,7 @@ npm install -g 9routerx && 9routerx
 
 ## 智能体与自动化
 
-用于构建智能体和 AI 工作流的开源工具。 24 项服务，23 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
+用于构建智能体和 AI 工作流的开源工具。 25 项服务，23 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
@@ -468,6 +471,7 @@ npm install -g 9routerx && 9routerx
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
+| [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | 尚未 |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | 尚未 |
 
 <a id="hosting"></a>

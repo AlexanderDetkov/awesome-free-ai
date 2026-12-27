@@ -26,20 +26,20 @@ AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
  96  LLM API                                   $0.00
  20  채팅 앱                                   $0.00
- 36  코딩 에이전트와 IDE                       $0.00
+ 38  코딩 에이전트와 IDE                       $0.00
  23  이미지 생성                               $0.00
- 16  비디오 생성                               $0.00
+ 17  비디오 생성                               $0.00
  23  오디오                                    $0.00
  15  임베딩과 RAG                              $0.00
   6  GPU와 노트북                              $0.00
  16  크레딧 프로그램                           $0.00
  11  로컬에서 모델 실행                        $0.00
- 24  에이전트와 자동화                         $0.00
+ 25  에이전트와 자동화                         $0.00
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-303  개 서비스, 모두 출처 있음
-288  사람이 확인함
+307  개 서비스, 모두 출처 있음
+290  사람이 확인함
 합계                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-27
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 303개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 307개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -223,7 +223,7 @@ npm install -g 9routerx && 9routerx
 
 ## 코딩 에이전트와 IDE
 
-무료 요금제 또는 자체 키로 쓰는 편집기, 터미널 에이전트, 앱 빌더. 36개 서비스. 34개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/coding/).
+무료 요금제 또는 자체 키로 쓰는 편집기, 터미널 에이전트, 앱 빌더. 38개 서비스. 35개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/coding/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
@@ -258,11 +258,13 @@ npm install -g 9routerx && 9routerx
 | [TestMu AI](https://awesome-free-ai.yanstd.dev/s/testmu/) | AI agent testing platform with a free plan and free OSS licenses. | Free: 500 credits once; OSS: unlimited free testing licenses | 카드 불필요 | 2026-12-22 |
 | [Trae](https://awesome-free-ai.yanstd.dev/s/trae/) | AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month. | Free: one-time usage allowance that does not reset monthly | 미기재 | 2026-12-16 |
 | [v0 by Vercel](https://awesome-free-ai.yanstd.dev/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | 미기재 | 2026-12-16 |
+| [Vortex by Mergestorm](https://awesome-free-ai.yanstd.dev/s/vortex/) | AI pull request review for GitHub with 40 free credits a month on public repos. | 40 credits/month (public reviews + Cyclone); private: 25-credit trial 14 days, then 10/month; 100 Surge CI minutes | 카드 불필요 | 2026-12-27 |
 | [Warp](https://awesome-free-ai.yanstd.dev/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | 미공개 | 미기재 | 2026-12-16 |
 | [What the Diff](https://awesome-free-ai.yanstd.dev/s/what-the-diff/) | AI pull-request descriptions and refactoring with 25,000 free tokens a month. | 25,000 tokens/month (~10 PRs); free plan rate limited | 카드 불필요 | 2026-12-22 |
 | [Windsurf Free](https://awesome-free-ai.yanstd.dev/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | 미기재 | 2026-12-16 |
 | [A7s Builder](https://awesome-free-ai.yanstd.dev/s/a7s-builder/) | MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys. | 미공개 |  | 아직 |
 | [Mel](https://awesome-free-ai.yanstd.dev/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | 카드 불필요 | 아직 |
+| [Orbi](https://awesome-free-ai.yanstd.dev/s/orbi/) | Open-source software delivery system for GitHub: label an Issue, get a tested, independently reviewed, merged PR; free to self-host. | 미공개 |  | 아직 |
 
 <a id="image"></a>
 
@@ -300,13 +302,14 @@ npm install -g 9routerx && 9routerx
 
 ## 비디오 생성
 
-매일 또는 매월 무료 비디오 크레딧, 일회성 체험, 오픈 모델. 16개 서비스. 16개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/video/).
+매일 또는 매월 무료 비디오 크레딧, 일회성 체험, 오픈 모델. 17개 서비스. 17개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
 | [Adobe Express](https://awesome-free-ai.yanstd.dev/s/adobe-express-video/) | AI video editing and generation in Adobe Express; the free plan includes limited AI credits. | Free plan: limited generative AI credits and assets; no credit card | 미기재 | 2026-12-16 |
 | [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/) | Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes. | Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available | 카드 불필요 | 2026-12-26 |
 | [Dreamina video](https://awesome-free-ai.yanstd.dev/s/dreamina-video/) | Free daily credits for AI image and video generation; no upfront payment. | 미공개 | 미기재 | 2026-12-16 |
+| [Everpop](https://awesome-free-ai.yanstd.dev/s/everpop/) | AI video clipping that turns uploaded long videos and podcasts into captioned Shorts and Reels, with a free first video and one free video each month. | First video free (no card); then 1 free video/month with a small mark; free public Shorts checker at /verify | 카드 불필요 | 2026-12-26 |
 | [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | 미공개 | 미기재 | 2026-12-16 |
 | [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | 미기재 | 2026-12-16 |
 | [Headbop Maker](https://awesome-free-ai.yanstd.dev/s/headbop-maker/) | Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up. | 1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account | 가입 불필요 | 2026-12-26 |
@@ -441,7 +444,7 @@ npm install -g 9routerx && 9routerx
 
 ## 에이전트와 자동화
 
-에이전트와 AI 워크플로를 만드는 오픈소스 빌더. 24개 서비스. 23개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/agents/).
+에이전트와 AI 워크플로를 만드는 오픈소스 빌더. 25개 서비스. 23개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 서비스 | 무료 내용 | 라이선스 | 확인 |
 | --- | --- | --- | --- |
@@ -468,6 +471,7 @@ npm install -g 9routerx && 9routerx
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
+| [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | 아직 |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | 아직 |
 
 <a id="hosting"></a>

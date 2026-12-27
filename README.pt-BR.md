@@ -26,20 +26,20 @@ AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
  96  APIs de LLM                               $0.00
  20  Apps de chat                              $0.00
- 36  Agentes de código e IDEs                  $0.00
+ 38  Agentes de código e IDEs                  $0.00
  23  Geração de imagens                        $0.00
- 16  Geração de vídeo                          $0.00
+ 17  Geração de vídeo                          $0.00
  23  Áudio                                     $0.00
  15  Embeddings e RAG                          $0.00
   6  GPUs e notebooks                          $0.00
  16  Programas de crédito                      $0.00
  11  Rodar modelos localmente                  $0.00
- 24  Agentes e automação                       $0.00
+ 25  Agentes e automação                       $0.00
   7  Hospedar apps de IA                       $0.00
  10  Gateways e roteadores                     $0.00
 ----------------------------------------------------
-303  serviços, cada um com uma fonte
-288  verificados por uma pessoa
+307  serviços, cada um com uma fonte
+290  verificados por uma pessoa
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Pesquise no site
 
-O [site](https://awesome-free-ai.yanstd.dev/) tem todos os 303 serviços em uma página. Pesquise por nome, modelo ou tarefa, e filtre por sem cartão de crédito, sem cadastro, compatível com OpenAI ou embutido no 9RouterX. Cada serviço tem sua própria página com os limites, a pegadinha e a fonte.
+O [site](https://awesome-free-ai.yanstd.dev/) tem todos os 307 serviços em uma página. Pesquise por nome, modelo ou tarefa, e filtre por sem cartão de crédito, sem cadastro, compatível com OpenAI ou embutido no 9RouterX. Cada serviço tem sua própria página com os limites, a pegadinha e a fonte.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Pesquisando vídeo no site Awesome Free AI e abrindo a categoria de agentes de programação" width="100%"></a>
 
@@ -223,7 +223,7 @@ Assistentes de IA grátis para usar no navegador ou no celular. 20 serviços. 18
 
 ## Agentes de código e IDEs
 
-Editores, agentes de terminal e criadores de apps com plano grátis ou sua própria chave. 36 serviços. 34 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/coding/).
+Editores, agentes de terminal e criadores de apps com plano grátis ou sua própria chave. 38 serviços. 35 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/coding/).
 
 | Serviço | O que é grátis | Limites | Requisitos | Verificado |
 | --- | --- | --- | --- | --- |
@@ -258,11 +258,13 @@ Editores, agentes de terminal e criadores de apps com plano grátis ou sua próp
 | [TestMu AI](https://awesome-free-ai.yanstd.dev/s/testmu/) | AI agent testing platform with a free plan and free OSS licenses. | Free: 500 credits once; OSS: unlimited free testing licenses | sem cartão | 2026-12-22 |
 | [Trae](https://awesome-free-ai.yanstd.dev/s/trae/) | AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month. | Free: one-time usage allowance that does not reset monthly | não informado | 2026-12-16 |
 | [v0 by Vercel](https://awesome-free-ai.yanstd.dev/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | não informado | 2026-12-16 |
+| [Vortex by Mergestorm](https://awesome-free-ai.yanstd.dev/s/vortex/) | AI pull request review for GitHub with 40 free credits a month on public repos. | 40 credits/month (public reviews + Cyclone); private: 25-credit trial 14 days, then 10/month; 100 Surge CI minutes | sem cartão | 2026-12-27 |
 | [Warp](https://awesome-free-ai.yanstd.dev/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | não publicado | não informado | 2026-12-16 |
 | [What the Diff](https://awesome-free-ai.yanstd.dev/s/what-the-diff/) | AI pull-request descriptions and refactoring with 25,000 free tokens a month. | 25,000 tokens/month (~10 PRs); free plan rate limited | sem cartão | 2026-12-22 |
 | [Windsurf Free](https://awesome-free-ai.yanstd.dev/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | não informado | 2026-12-16 |
 | [A7s Builder](https://awesome-free-ai.yanstd.dev/s/a7s-builder/) | MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys. | não publicado |  | ainda não |
 | [Mel](https://awesome-free-ai.yanstd.dev/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | sem cartão | ainda não |
+| [Orbi](https://awesome-free-ai.yanstd.dev/s/orbi/) | Open-source software delivery system for GitHub: label an Issue, get a tested, independently reviewed, merged PR; free to self-host. | não publicado |  | ainda não |
 
 <a id="image"></a>
 
@@ -300,13 +302,14 @@ Crie e edite imagens grátis, no navegador, por API ou na sua própria GPU. 23 s
 
 ## Geração de vídeo
 
-Créditos de vídeo grátis diários ou mensais, testes únicos e modelos abertos. 16 serviços. 16 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/video/).
+Créditos de vídeo grátis diários ou mensais, testes únicos e modelos abertos. 17 serviços. 17 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Serviço | O que é grátis | Limites | Requisitos | Verificado |
 | --- | --- | --- | --- | --- |
 | [Adobe Express](https://awesome-free-ai.yanstd.dev/s/adobe-express-video/) | AI video editing and generation in Adobe Express; the free plan includes limited AI credits. | Free plan: limited generative AI credits and assets; no credit card | não informado | 2026-12-16 |
 | [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/) | Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes. | Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available | sem cartão | 2026-12-26 |
 | [Dreamina video](https://awesome-free-ai.yanstd.dev/s/dreamina-video/) | Free daily credits for AI image and video generation; no upfront payment. | não publicado | não informado | 2026-12-16 |
+| [Everpop](https://awesome-free-ai.yanstd.dev/s/everpop/) | AI video clipping that turns uploaded long videos and podcasts into captioned Shorts and Reels, with a free first video and one free video each month. | First video free (no card); then 1 free video/month with a small mark; free public Shorts checker at /verify | sem cartão | 2026-12-26 |
 | [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | não publicado | não informado | 2026-12-16 |
 | [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | não informado | 2026-12-16 |
 | [Headbop Maker](https://awesome-free-ai.yanstd.dev/s/headbop-maker/) | Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up. | 1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account | sem cadastro | 2026-12-26 |
@@ -441,7 +444,7 @@ Ferramentas grátis para rodar modelos abertos na sua própria máquina. 11 serv
 
 ## Agentes e automação
 
-Ferramentas open-source para construir agentes e fluxos de IA. 24 serviços. 23 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/agents/).
+Ferramentas open-source para construir agentes e fluxos de IA. 25 serviços. 23 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Serviço | O que é grátis | Licença | Verificado |
 | --- | --- | --- | --- |
@@ -468,6 +471,7 @@ Ferramentas open-source para construir agentes e fluxos de IA. 24 serviços. 23 
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
+| [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | ainda não |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | ainda não |
 
 <a id="hosting"></a>

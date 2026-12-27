@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 303 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-27.
+> Curated, machine-readable list of free AI services: 307 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-27.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -161,11 +161,13 @@
 - [TestMu AI](https://awesome-free-ai.yanstd.dev/s/testmu/): AI agent testing platform with a free plan and free OSS licenses. Limits: Free: 500 credits once; OSS: unlimited free testing licenses. Verified 2026-12-22.
 - [Trae](https://awesome-free-ai.yanstd.dev/s/trae/): AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month. Limits: Free: one-time usage allowance that does not reset monthly. Verified 2026-12-16.
 - [v0 by Vercel](https://awesome-free-ai.yanstd.dev/s/v0/): AI UI and app generator with a free plan capped at 7 messages a day. Limits: 7 messages/day on the Free plan. Verified 2026-12-16.
+- [Vortex by Mergestorm](https://awesome-free-ai.yanstd.dev/s/vortex/): AI pull request review for GitHub with 40 free credits a month on public repos. Limits: 40 credits/month (public reviews + Cyclone); private: 25-credit trial 14 days, then 10/month; 100 Surge CI minutes. Verified 2026-12-27.
 - [Warp](https://awesome-free-ai.yanstd.dev/s/warp/): Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. Verified 2026-12-16.
 - [What the Diff](https://awesome-free-ai.yanstd.dev/s/what-the-diff/): AI pull-request descriptions and refactoring with 25,000 free tokens a month. Limits: 25,000 tokens/month (~10 PRs); free plan rate limited. Verified 2026-12-22.
 - [Windsurf Free](https://awesome-free-ai.yanstd.dev/s/windsurf-free/): Free plan with a light quota to code with agents and unlimited Tab completions. Limits: Light quota to code with agents; limited model availability; unlimited inline edits and Tab. Verified 2026-12-16.
 - [A7s Builder](https://awesome-free-ai.yanstd.dev/s/a7s-builder/): MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys. Not verified yet.
 - [Mel](https://awesome-free-ai.yanstd.dev/s/mel/): Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. Limits: 1 parallel agent, 3 images per message, 30-day cross-session memory. Not verified yet.
+- [Orbi](https://awesome-free-ai.yanstd.dev/s/orbi/): Open-source software delivery system for GitHub: label an Issue, get a tested, independently reviewed, merged PR; free to self-host. Not verified yet.
 
 ## Free AI image generators
 
@@ -198,6 +200,7 @@
 - [Adobe Express](https://awesome-free-ai.yanstd.dev/s/adobe-express-video/): AI video editing and generation in Adobe Express; the free plan includes limited AI credits. Limits: Free plan: limited generative AI credits and assets; no credit card. Verified 2026-12-16.
 - [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/): Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes. Limits: Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available. Verified 2026-12-26.
 - [Dreamina video](https://awesome-free-ai.yanstd.dev/s/dreamina-video/): Free daily credits for AI image and video generation; no upfront payment. Verified 2026-12-16.
+- [Everpop](https://awesome-free-ai.yanstd.dev/s/everpop/): AI video clipping that turns uploaded long videos and podcasts into captioned Shorts and Reels, with a free first video and one free video each month. Limits: First video free (no card); then 1 free video/month with a small mark; free public Shorts checker at /verify. Verified 2026-12-26.
 - [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/): Free of charge plan with a Google Account; paid Google AI subscriptions add features. Verified 2026-12-16.
 - [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/): AI video generator with new-user free credits and paid credit packs. Limits: New-user free credits; amount not published. Verified 2026-12-16.
 - [Headbop Maker](https://awesome-free-ai.yanstd.dev/s/headbop-maker/): Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up. Limits: 1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account. Verified 2026-12-26.
@@ -323,6 +326,7 @@
 - [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/): Web scraping API with 2,000 free API credits each month and proxy handling. Limits: Free: 2,000 API credits/month, max 2 concurrent requests. Verified 2026-12-19.
 - [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/): Workflow automation platform with a $0 self-hosted plan and no execution cap. Limits: Self-host $0/mo, unlimited executions; 100 free app guests per 30 days; Enterprise from $120/mo. Verified 2026-12-19.
 - [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/): Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. Limits: 5,000 trial credits for 14 days; 0.2 QPS, 1 concurrent; search 5 calls/day; first page only. Verified 2026-12-20.
+- [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/): Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. Limits: Free: up to 10 owned agents, 1 /loop, 1 Room OKR; BYOS Cloud sandboxes cost 0 platform Credits (own official subscription required). Not verified yet.
 - [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/): MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. Not verified yet.
 
 ## Free hosting for AI apps
