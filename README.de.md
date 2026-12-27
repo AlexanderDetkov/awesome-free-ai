@@ -24,7 +24,7 @@ Jeder kostenlose KI-Dienst in einer Liste: kostenlose LLM-APIs, KI-Chat-Apps, Co
 ```text
 AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
- 96  LLM-APIs                                  $0.00
+ 95  LLM-APIs                                  $0.00
  20  Chat-Apps                                 $0.00
  38  Coding-Agenten und IDEs                   $0.00
  23  Bildgenerierung                           $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-27
   7  KI-Apps hosten                            $0.00
  10  Gateways und Router                       $0.00
 ----------------------------------------------------
-307  Dienste, jeder mit Quelle
-290  von Menschen geprüft
+306  Dienste, jeder mit Quelle
+287  von Menschen geprüft
 GESAMT                                         $0.00
 ```
 
@@ -47,7 +47,7 @@ GESAMT                                         $0.00
 
 ## Auf der Website suchen
 
-Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 307 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
+Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 306 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Auf der Awesome-Free-AI-Website nach Video suchen und die Kategorie Coding-Agenten öffnen" width="100%"></a>
 
@@ -89,7 +89,7 @@ Andere Open-Source-Gateways stehen unter [Gateways und Router](#gateways).
 
 ## LLM-APIs
 
-API-Schlüssel mit kostenlosem Kontingent, kostenlosen Modellen oder Anmeldeguthaben. Die meisten sind OpenAI-kompatibel. 96 Dienste. 30 in 9RouterX eingebaut. 92 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+API-Schlüssel mit kostenlosem Kontingent, kostenlosen Modellen oder Anmeldeguthaben. Die meisten sind OpenAI-kompatibel. 95 Dienste. 30 in 9RouterX eingebaut. 89 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | Dienst | Was kostenlos ist | Limits | Voraussetzungen | API | 9RouterX | Geprüft |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -113,7 +113,6 @@ API-Schlüssel mit kostenlosem Kontingent, kostenlosen Modellen oder Anmeldeguth
 | [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/) | Free-tier chat models with per-IP limits and no wallet or payment required. | 10 requests/minute and 100/hour per IP on free chat models | keine Anmeldung | OpenAI-Format | Importdatei | 2026-12-18 |
 | [Bytez](https://awesome-free-ai.yanstd.dev/s/bytez/) | Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. | $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B | nicht angegeben | OpenAI-Format | Importdatei | 2026-12-19 |
 | [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | Inference API with a $5 free trial credit and token-based rate limits. | Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap | Verified payment method | OpenAI-Format | eingebaut | 2026-12-26 |
-| [CheapLLM](https://awesome-free-ai.yanstd.dev/s/cheapllm/) | qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. | qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context | nicht angegeben | OpenAI-Format | Importdatei | 2026-12-18 |
 | [CLōD](https://awesome-free-ai.yanstd.dev/s/clod/) | Free text, image and video models with daily allowances and no card required. | 50 text req + 200K tokens/day; 3 video + 5 image/day; 8K in/2K out per request | keine Karte |  |  | 2026-12-26 |
 | [Cloudflare Workers AI](https://awesome-free-ai.yanstd.dev/s/cloudflare-workers-ai/) | Daily free neuron allowance for text, image and speech models on Workers AI. | 10,000 Neurons/day | nicht angegeben | OpenAI-Format | eingebaut | 2026-12-16 |
 | [Cohere](https://awesome-free-ai.yanstd.dev/s/cohere/) | Trial API key for Command, Embed and Rerank models. | 1,000 API calls/month | nicht angegeben | eigenes Format | eingebaut | 2026-12-16 |
@@ -171,12 +170,10 @@ API-Schlüssel mit kostenlosem Kontingent, kostenlosen Modellen oder Anmeldeguth
 | [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | nicht angegeben |  |  | 2026-12-18 |
 | [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | keine Karte, Identity verification | OpenAI-Format | eingebaut | 2026-12-26 |
 | [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | nicht angegeben | OpenAI-Format | Importdatei | 2026-12-19 |
-| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (von den Maintainern) | AI token marketplace with a free tier of shared daily tokens and a public API key. | Shared daily quota across all users; resets 00:00 UTC. No number published. | keine Anmeldung | OpenAI-Format | Importdatei | 2026-12-21 |
 | [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Daily free token allowance for an LLM API, with per-key and per-network rate limits. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | nicht angegeben |  |  | 2026-12-19 |
 | [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/) | Free one-year token quota for language models on Tencent TokenHub, shared across models. | 1M tokens per language model, valid 1 year; shared across models; one claim per model | nicht angegeben |  |  | 2026-12-19 |
 | [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. | nicht veröffentlicht | nicht angegeben | OpenAI-Format | eingebaut | 2026-12-16 |
 | [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | keine Karte |  |  | 2026-12-25 |
-| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | nicht angegeben |  |  | 2026-12-26 |
 | [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | nicht angegeben | OpenAI-Format | eingebaut | 2026-12-16 |
 | [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/) | Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. | 200,000 tokens/day, 30 requests/minute | keine Karte, GitHub account at least 90 days old | OpenAI-Format | Importdatei | 2026-12-16 |
 | [Vercel AI Gateway](https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/) | Every Vercel team gets $5/month in AI Gateway credits for free-tier models. | $5/month credit, free-tier models only | nicht angegeben | OpenAI-Format | eingebaut | 2026-12-16 |
@@ -188,6 +185,8 @@ API-Schlüssel mit kostenlosem Kontingent, kostenlosen Modellen oder Anmeldeguth
 | [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free trial credit for uncensored model inference with zero prompt retention. | $0.20 trial credit, valid 30 days | keine Karte |  |  | 2026-12-26 |
 | [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required. | Not published; free plan with baseline rate limits | keine Karte |  |  | 2026-12-25 |
 | [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | 200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges | keine Karte | OpenAI-Format | Importdatei | 2026-12-26 |
+| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (von den Maintainern) | AI token marketplace with a free tier of shared daily tokens and a public API key. | 200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB) | keine Anmeldung | OpenAI-Format | Importdatei | 2026-12-27 |
+| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Limited-time free tier for one abliterated model; $0.10 trial credit also offered. | Qwen4 35B A3B free: 10 RPM, 2 concurrent, 256K context, 32K output; limited time | nicht angegeben |  |  | 2026-12-27 |
 | [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | nicht angegeben |  |  | noch nicht |
 
 <a id="chat"></a>
@@ -529,6 +528,7 @@ Dienste, die früher kostenlos waren, mit Datum und Quelle.
 | Mistral La Plateforme Experiment plan | No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402. [source](https://docs.mistral.ai/admin/billing-usage/usage-limits) |  |
 | Intel Tiber AI Cloud | ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms. [source](https://cloud.intel.com) |  |
 | Images Upscale | Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days. [source](https://www.images-upscale.com/en/image-upscaler) | 2026-12-22 |
+| CheapLLM | Docs on 2026-12-27 say Qwen4 35B A3B is now paid and credit only, with no free tier. [source](https://cheapllm.shop/docs) |  |
 
 ## Mitwirken
 

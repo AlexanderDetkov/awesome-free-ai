@@ -24,7 +24,7 @@
 ```text
 AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
- 96  LLM API                                   $0.00
+ 95  LLM API                                   $0.00
  20  채팅 앱                                   $0.00
  38  코딩 에이전트와 IDE                       $0.00
  23  이미지 생성                               $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-27
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-307  개 서비스, 모두 출처 있음
-290  사람이 확인함
+306  개 서비스, 모두 출처 있음
+287  사람이 확인함
 합계                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-27
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 307개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 306개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -89,7 +89,7 @@ npm install -g 9routerx && 9routerx
 
 ## LLM API
 
-무료 한도, 무료 모델 또는 가입 크레딧이 있는 API 키. 대부분 OpenAI 호환. 96개 서비스. 30개는 9RouterX에 내장. 92개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+무료 한도, 무료 모델 또는 가입 크레딧이 있는 API 키. 대부분 OpenAI 호환. 95개 서비스. 30개는 9RouterX에 내장. 89개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | API | 9RouterX | 확인 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -113,7 +113,6 @@ npm install -g 9routerx && 9routerx
 | [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/) | Free-tier chat models with per-IP limits and no wallet or payment required. | 10 requests/minute and 100/hour per IP on free chat models | 가입 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-18 |
 | [Bytez](https://awesome-free-ai.yanstd.dev/s/bytez/) | Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. | $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B | 미기재 | OpenAI 형식 | 가져오기 파일 | 2026-12-19 |
 | [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | Inference API with a $5 free trial credit and token-based rate limits. | Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap | Verified payment method | OpenAI 형식 | 내장 | 2026-12-26 |
-| [CheapLLM](https://awesome-free-ai.yanstd.dev/s/cheapllm/) | qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. | qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context | 미기재 | OpenAI 형식 | 가져오기 파일 | 2026-12-18 |
 | [CLōD](https://awesome-free-ai.yanstd.dev/s/clod/) | Free text, image and video models with daily allowances and no card required. | 50 text req + 200K tokens/day; 3 video + 5 image/day; 8K in/2K out per request | 카드 불필요 |  |  | 2026-12-26 |
 | [Cloudflare Workers AI](https://awesome-free-ai.yanstd.dev/s/cloudflare-workers-ai/) | Daily free neuron allowance for text, image and speech models on Workers AI. | 10,000 Neurons/day | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
 | [Cohere](https://awesome-free-ai.yanstd.dev/s/cohere/) | Trial API key for Command, Embed and Rerank models. | 1,000 API calls/month | 미기재 | 자체 형식 | 내장 | 2026-12-16 |
@@ -171,12 +170,10 @@ npm install -g 9routerx && 9routerx
 | [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | 미기재 |  |  | 2026-12-18 |
 | [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | 카드 불필요, Identity verification | OpenAI 형식 | 내장 | 2026-12-26 |
 | [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | 미기재 | OpenAI 형식 | 가져오기 파일 | 2026-12-19 |
-| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (관리자 제공) | AI token marketplace with a free tier of shared daily tokens and a public API key. | Shared daily quota across all users; resets 00:00 UTC. No number published. | 가입 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-21 |
 | [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Daily free token allowance for an LLM API, with per-key and per-network rate limits. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | 미기재 |  |  | 2026-12-19 |
 | [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/) | Free one-year token quota for language models on Tencent TokenHub, shared across models. | 1M tokens per language model, valid 1 year; shared across models; one claim per model | 미기재 |  |  | 2026-12-19 |
 | [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. | 미공개 | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
 | [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | 카드 불필요 |  |  | 2026-12-25 |
-| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | 미기재 |  |  | 2026-12-26 |
 | [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
 | [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/) | Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. | 200,000 tokens/day, 30 requests/minute | 카드 불필요, GitHub account at least 90 days old | OpenAI 형식 | 가져오기 파일 | 2026-12-16 |
 | [Vercel AI Gateway](https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/) | Every Vercel team gets $5/month in AI Gateway credits for free-tier models. | $5/month credit, free-tier models only | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
@@ -188,6 +185,8 @@ npm install -g 9routerx && 9routerx
 | [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free trial credit for uncensored model inference with zero prompt retention. | $0.20 trial credit, valid 30 days | 카드 불필요 |  |  | 2026-12-26 |
 | [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required. | Not published; free plan with baseline rate limits | 카드 불필요 |  |  | 2026-12-25 |
 | [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | 200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges | 카드 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-26 |
+| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (관리자 제공) | AI token marketplace with a free tier of shared daily tokens and a public API key. | 200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB) | 가입 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-27 |
+| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Limited-time free tier for one abliterated model; $0.10 trial credit also offered. | Qwen4 35B A3B free: 10 RPM, 2 concurrent, 256K context, 32K output; limited time | 미기재 |  |  | 2026-12-27 |
 | [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | 미기재 |  |  | 아직 |
 
 <a id="chat"></a>
@@ -529,6 +528,7 @@ AI 데모와 작은 앱을 무료로 배포할 곳. 7개 서비스. 7개는 사�
 | Mistral La Plateforme Experiment plan | No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402. [source](https://docs.mistral.ai/admin/billing-usage/usage-limits) |  |
 | Intel Tiber AI Cloud | ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms. [source](https://cloud.intel.com) |  |
 | Images Upscale | Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days. [source](https://www.images-upscale.com/en/image-upscaler) | 2026-12-22 |
+| CheapLLM | Docs on 2026-12-27 say Qwen4 35B A3B is now paid and credit only, with no free tier. [source](https://cheapllm.shop/docs) |  |
 
 ## 기여
 

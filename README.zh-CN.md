@@ -24,7 +24,7 @@
 ```text
 AWESOME FREE AI                           2026-12-27
 ----------------------------------------------------
- 96  大模型 API                                $0.00
+ 95  大模型 API                                $0.00
  20  聊天应用                                  $0.00
  38  编程智能体与 IDE                          $0.00
  23  图像生成                                  $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-27
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-307  项服务，均有来源
-290  已人工核验
+306  项服务，均有来源
+287  已人工核验
 合计                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-27
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 307 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 306 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -89,7 +89,7 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 96 项服务，30 项已内置于 9RouterX，92 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 95 项服务，30 项已内置于 9RouterX，89 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -113,7 +113,6 @@ npm install -g 9routerx && 9routerx
 | [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/) | Free-tier chat models with per-IP limits and no wallet or payment required. | 10 requests/minute and 100/hour per IP on free chat models | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-18 |
 | [Bytez](https://awesome-free-ai.yanstd.dev/s/bytez/) | Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. | $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-19 |
 | [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | 推理 API，提供 5 美元试用额度，并按 token 限速。 | Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap | Verified payment method | OpenAI 格式 | 已内置 | 2026-12-26 |
-| [CheapLLM](https://awesome-free-ai.yanstd.dev/s/cheapllm/) | qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. | qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-18 |
 | [CLōD](https://awesome-free-ai.yanstd.dev/s/clod/) | Free text, image and video models with daily allowances and no card required. | 50 text req + 200K tokens/day; 3 video + 5 image/day; 8K in/2K out per request | 无需银行卡 |  |  | 2026-12-26 |
 | [Cloudflare Workers AI](https://awesome-free-ai.yanstd.dev/s/cloudflare-workers-ai/) | Workers AI 每天提供免费 neuron 额度，用于文本、图像和语音模型。 | 10,000 Neurons/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Cohere](https://awesome-free-ai.yanstd.dev/s/cohere/) | Command、Embed 和 Rerank 模型提供试用 API 密钥。 | 1,000 API calls/month | 未说明 | 自有格式 | 已内置 | 2026-12-16 |
@@ -171,12 +170,10 @@ npm install -g 9routerx && 9routerx
 | [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | 未说明 |  |  | 2026-12-18 |
 | [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | 在 100 多个模型、以付费为主的目录中提供永久免费模型。 | Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | 无需银行卡, Identity verification | OpenAI 格式 | 已内置 | 2026-12-26 |
 | [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-19 |
-| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | Shared daily quota across all users; resets 00:00 UTC. No number published. | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-21 |
 | [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Daily free token allowance for an LLM API, with per-key and per-network rate limits. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | 未说明 |  |  | 2026-12-19 |
 | [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/) | Free one-year token quota for language models on Tencent TokenHub, shared across models. | 1M tokens per language model, valid 1 year; shared across models; one claim per model | 未说明 |  |  | 2026-12-19 |
 | [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | 无需银行卡 |  |  | 2026-12-25 |
-| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | 未说明 |  |  | 2026-12-26 |
 | [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/) | 四种开源模型提供免费 OpenAI 兼容 API，每天 200,000 token，无需信用卡。 | 200,000 tokens/day, 30 requests/minute | 无需银行卡, GitHub account at least 90 days old | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Vercel AI Gateway](https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/) | 每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。 | $5/month credit, free-tier models only | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
@@ -188,6 +185,8 @@ npm install -g 9routerx && 9routerx
 | [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free trial credit for uncensored model inference with zero prompt retention. | $0.20 trial credit, valid 30 days | 无需银行卡 |  |  | 2026-12-26 |
 | [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required. | Not published; free plan with baseline rate limits | 无需银行卡 |  |  | 2026-12-25 |
 | [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | 200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-26 |
+| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB) | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-27 |
+| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Limited-time free tier for one abliterated model; $0.10 trial credit also offered. | Qwen4 35B A3B free: 10 RPM, 2 concurrent, 256K context, 32K output; limited time | 未说明 |  |  | 2026-12-27 |
 | [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | 未说明 |  |  | 尚未 |
 
 <a id="chat"></a>
@@ -529,6 +528,7 @@ npm install -g 9routerx && 9routerx
 | Mistral La Plateforme Experiment plan | No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402. [source](https://docs.mistral.ai/admin/billing-usage/usage-limits) |  |
 | Intel Tiber AI Cloud | ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms. [source](https://cloud.intel.com) |  |
 | Images Upscale | Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days. [source](https://www.images-upscale.com/en/image-upscaler) | 2026-12-22 |
+| CheapLLM | Docs on 2026-12-27 say Qwen4 35B A3B is now paid and credit only, with no free tier. [source](https://cheapllm.shop/docs) |  |
 
 ## 参与贡献
 

@@ -6,10 +6,10 @@
   "updated": "2026-12-27",
   "bot_checked_at": "2026-12-27T07:11:33.000Z",
   "counts": {
-    "total": 307,
-    "verified": 290,
+    "total": 306,
+    "verified": 287,
     "by_category": {
-      "llm-api": 96,
+      "llm-api": 95,
       "chat": 20,
       "coding": 38,
       "image": 23,
@@ -1145,55 +1145,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-27T07:11:09.522Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cerebras/"
-    },
-    {
-      "id": "cheapllm",
-      "name": "CheapLLM",
-      "category": "llm-api",
-      "url": "https://cheapllm.shop/",
-      "summary": "qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only.",
-      "summary_i18n": {
-        "id": "qwen4-35b-a3b gratis tanpa batas per jam; model DeepSeek hanya pakai kredit."
-      },
-      "free_type": "permanent",
-      "limits": "qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://cheapllm.shop/v1",
-        "keyless": false,
-        "models_endpoint_public": false
-      },
-      "affiliation": "none",
-      "tos": "ok",
-      "notes": "Free requests are for your own use: no reselling, proxy or key pooling. Only the Qwen model is free.",
-      "watch": {
-        "url": "https://cheapllm.shop/docs",
-        "contains": [
-          "is free with no hourly limit and needs no credit"
-        ]
-      },
-      "status": "active",
-      "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
-      "added": "2026-12-18",
-      "evidence": [
-        {
-          "url": "https://cheapllm.shop/docs",
-          "quote": "is free with no hourly limit and needs no credit",
-          "checked": "2026-12-18"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-27T07:11:10.040Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/cheapllm/"
     },
     {
       "id": "clod",
@@ -4114,62 +4065,6 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/simplellm/"
     },
     {
-      "id": "supertoken",
-      "name": "SuperToken",
-      "category": "llm-api",
-      "url": "https://std.ai.id",
-      "summary": "AI token marketplace with a free tier of shared daily tokens and a public API key.",
-      "summary_i18n": {
-        "id": "Marketplace token AI dengan paket gratis token harian bersama dan API key publik.",
-        "zh-CN": "AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。"
-      },
-      "free_type": "permanent",
-      "limits": "Shared daily quota across all users; resets 00:00 UTC. No number published.",
-      "access": [
-        "api",
-        "web"
-      ],
-      "requires": {
-        "account": false,
-        "credit_card": false,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://std.ai.id/v1",
-        "keyless": false,
-        "models_endpoint_public": false
-      },
-      "affiliation": "maintainer",
-      "notes": "Free tier needs no signup and uses one shared public API key; the daily quota is shared by all users and resets 00:00 UTC. The quota size is not published.",
-      "watch": {
-        "url": "https://std.ai.id/free",
-        "contains": [
-          "kuota harian untuk seluruh pengguna"
-        ]
-      },
-      "tos": "ok",
-      "status": "active",
-      "status_since": "2026-12-17",
-      "last_verified": "2026-12-21",
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://std.ai.id/free",
-          "quote": "Kuota Free Tier dibatasi kuota harian untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).",
-          "checked": "2026-12-21"
-        },
-        {
-          "url": "https://std.ai.id/docs",
-          "quote": "BASE URL https://std.ai.id/v1",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-27T07:11:17.136Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/"
-    },
-    {
       "id": "synap402",
       "name": "Synap402",
       "category": "llm-api",
@@ -4360,49 +4255,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-27T07:11:18.478Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/token-harbor/"
-    },
-    {
-      "id": "uncensoredlabs",
-      "name": "UncensoredLabs",
-      "category": "llm-api",
-      "url": "https://uncensoredlabs.dev/",
-      "summary": "Free tier for one abliterated model with no daily cap and email verification.",
-      "free_type": "trial",
-      "limits": "Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": "Zero prompt logs.",
-      "affiliation": "none",
-      "notes": "Limited-time free tier for qwen4-35b-a3b-abliterated; $0.10 trial credit also offered.",
-      "models": [
-        "qwen4-35b-a3b-abliterated"
-      ],
-      "watch": {
-        "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
-        "contains": [
-          "no daily cap"
-        ]
-      },
-      "status": "active",
-      "last_verified": "2026-12-26",
-      "added": "2026-12-19",
-      "evidence": [
-        {
-          "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
-          "quote": "Limited time: Email-verified accounts can use this model free with no daily cap (10 RPM · 2 concurrent · 256K context · 32K max output).",
-          "checked": "2026-12-26"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-27T07:11:18.752Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/"
     },
     {
       "id": "upstage",
@@ -4914,6 +4766,106 @@
       "display_status": "changed",
       "bot_checked_at": "2026-12-27T07:11:15.654Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/"
+    },
+    {
+      "id": "supertoken",
+      "name": "SuperToken",
+      "category": "llm-api",
+      "url": "https://std.ai.id",
+      "summary": "AI token marketplace with a free tier of shared daily tokens and a public API key.",
+      "summary_i18n": {
+        "id": "Marketplace token AI dengan paket gratis token harian bersama dan API key publik.",
+        "zh-CN": "AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。"
+      },
+      "free_type": "permanent",
+      "limits": "200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB)",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://std.ai.id/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "maintainer",
+      "notes": "Free tier needs no signup and uses one shared public API key; 200 million tokens/day is shared by all users and resets 00:00 UTC (07:00 WIB).",
+      "watch": {
+        "url": "https://std.ai.id/free",
+        "contains": [
+          "200 juta token per hari untuk seluruh pengguna"
+        ]
+      },
+      "tos": "ok",
+      "status": "changed",
+      "status_since": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://std.ai.id/free",
+          "quote": "Kuota Free Tier dibatasi 200 juta token per hari untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).",
+          "checked": "2026-12-27"
+        },
+        {
+          "url": "https://std.ai.id/docs",
+          "quote": "BASE URL https://std.ai.id/v1",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "changed",
+      "bot_checked_at": "2026-12-27T07:11:17.136Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/"
+    },
+    {
+      "id": "uncensoredlabs",
+      "name": "UncensoredLabs",
+      "category": "llm-api",
+      "url": "https://uncensoredlabs.dev/",
+      "summary": "Limited-time free tier for one abliterated model; $0.10 trial credit also offered.",
+      "free_type": "trial",
+      "limits": "Qwen4 35B A3B free: 10 RPM, 2 concurrent, 256K context, 32K output; limited time",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "Zero prompt logs.",
+      "affiliation": "none",
+      "notes": "Limited-time free tier for qwen4-35b-a3b-abliterated; $0.10 trial credit also offered.",
+      "models": [
+        "qwen4-35b-a3b-abliterated"
+      ],
+      "watch": {
+        "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
+        "contains": [
+          "10 RPM · 2 concurrent · 256K context · 32K max output"
+        ]
+      },
+      "status": "changed",
+      "status_since": "2026-12-27",
+      "last_verified": "2026-12-27",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
+          "quote": "Limited time: Free at $0 balance or via qwen4-35b-a3b-abliterated: free (10 RPM · 2 concurrent · 256K context · 32K max output).",
+          "checked": "2026-12-27"
+        }
+      ],
+      "display_status": "changed",
+      "bot_checked_at": "2026-12-27T07:11:18.752Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/"
     },
     {
       "id": "friendli-ai",
@@ -13567,6 +13519,12 @@
       "ended": "2026-12-22",
       "what": "Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days.",
       "source": "https://www.images-upscale.com/en/image-upscaler"
+    },
+    {
+      "name": "CheapLLM",
+      "ended": null,
+      "what": "Docs on 2026-12-27 say Qwen4 35B A3B is now paid and credit only, with no free tier.",
+      "source": "https://cheapllm.shop/docs"
     }
   ]
 }

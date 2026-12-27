@@ -448,28 +448,6 @@
       "last_verified": "2026-12-26"
     },
     {
-      "id": "cheapllm",
-      "name": "CheapLLM",
-      "url": "https://cheapllm.shop/",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/cheapllm/",
-      "signup_url": null,
-      "base_url": "https://cheapllm.shop/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "permanent",
-      "limits": "qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context",
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "ok",
-      "data_use": null,
-      "status": "active",
-      "last_verified": "2026-12-18"
-    },
-    {
       "id": "clod",
       "name": "CLōD",
       "url": "https://clod.io/",
@@ -1721,28 +1699,6 @@
       "last_verified": "2026-12-19"
     },
     {
-      "id": "supertoken",
-      "name": "SuperToken",
-      "url": "https://std.ai.id",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/",
-      "signup_url": null,
-      "base_url": "https://std.ai.id/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "permanent",
-      "limits": "Shared daily quota across all users; resets 00:00 UTC. No number published.",
-      "requires": {
-        "account": false,
-        "credit_card": false,
-        "phone": null
-      },
-      "tos": "ok",
-      "data_use": null,
-      "status": "active",
-      "last_verified": "2026-12-21"
-    },
-    {
       "id": "synap402",
       "name": "Synap402",
       "url": "https://synap402.com",
@@ -1829,28 +1785,6 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-25"
-    },
-    {
-      "id": "uncensoredlabs",
-      "name": "UncensoredLabs",
-      "url": "https://uncensoredlabs.dev/",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/",
-      "signup_url": null,
-      "base_url": null,
-      "openai_compatible": false,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "trial",
-      "limits": "Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output",
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": "Zero prompt logs.",
-      "status": "active",
-      "last_verified": "2026-12-26"
     },
     {
       "id": "upstage",
@@ -2089,6 +2023,50 @@
       "data_use": null,
       "status": "changed",
       "last_verified": "2026-12-26"
+    },
+    {
+      "id": "supertoken",
+      "name": "SuperToken",
+      "url": "https://std.ai.id",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/",
+      "signup_url": null,
+      "base_url": "https://std.ai.id/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB)",
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "changed",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "id": "uncensoredlabs",
+      "name": "UncensoredLabs",
+      "url": "https://uncensoredlabs.dev/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Qwen4 35B A3B free: 10 RPM, 2 concurrent, 256K context, 32K output; limited time",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "Zero prompt logs.",
+      "status": "changed",
+      "last_verified": "2026-12-27"
     },
     {
       "id": "friendli-ai",
