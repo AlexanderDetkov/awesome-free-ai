@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-27T07:11:33.000Z",
+  "checked_at": "2026-12-28T08:06:10.751Z",
   "results": {
     "activepieces": {
-      "checked_at": "2026-12-27T07:10:56.255Z",
+      "checked_at": "2026-12-28T08:05:12.269Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -14,21 +14,34 @@
       },
       "consecutive_failures": 0
     },
-    "apify": {
-      "checked_at": "2026-12-27T07:10:56.290Z",
+    "agentschat": {
+      "checked_at": "2026-12-28T08:05:12.300Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "3dc3108cf7b56275",
+        "hash": "27fff0c032139a05",
+        "changed": false,
+        "missing": []
+      },
+      "consecutive_failures": 0
+    },
+    "apify": {
+      "checked_at": "2026-12-28T08:05:12.301Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "ac81359b1a779f5c",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "brave-search-api": {
-      "checked_at": "2026-12-27T07:10:56.291Z",
+      "checked_at": "2026-12-28T08:05:12.301Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -41,7 +54,7 @@
       "consecutive_failures": 0
     },
     "browser-use": {
-      "checked_at": "2026-12-27T07:10:56.292Z",
+      "checked_at": "2026-12-28T08:05:12.302Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -49,7 +62,7 @@
       "consecutive_failures": 0
     },
     "browserbase": {
-      "checked_at": "2026-12-27T07:10:56.293Z",
+      "checked_at": "2026-12-28T08:05:12.303Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -62,7 +75,7 @@
       "consecutive_failures": 0
     },
     "crewai": {
-      "checked_at": "2026-12-27T07:10:56.294Z",
+      "checked_at": "2026-12-28T08:05:12.304Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -70,7 +83,7 @@
       "consecutive_failures": 0
     },
     "dify": {
-      "checked_at": "2026-12-27T07:10:56.295Z",
+      "checked_at": "2026-12-28T08:05:12.304Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -83,7 +96,7 @@
       "consecutive_failures": 0
     },
     "exa": {
-      "checked_at": "2026-12-27T07:10:56.296Z",
+      "checked_at": "2026-12-28T08:05:12.456Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -96,20 +109,20 @@
       "consecutive_failures": 0
     },
     "firecrawl": {
-      "checked_at": "2026-12-27T07:10:56.583Z",
+      "checked_at": "2026-12-28T08:05:12.498Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "76d6838fdaa089cd",
+        "hash": "5f32f08e874a07e6",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "health-vietnam": {
-      "checked_at": "2026-12-27T07:10:56.656Z",
+      "checked_at": "2026-12-28T08:05:12.529Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -117,7 +130,7 @@
       "consecutive_failures": 0
     },
     "langflow": {
-      "checked_at": "2026-12-27T07:10:56.737Z",
+      "checked_at": "2026-12-28T08:05:12.535Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -125,7 +138,7 @@
       "consecutive_failures": 0
     },
     "linkup": {
-      "checked_at": "2026-12-27T07:10:56.742Z",
+      "checked_at": "2026-12-28T08:05:12.555Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -138,7 +151,7 @@
       "consecutive_failures": 0
     },
     "mooncatcher-wire": {
-      "checked_at": "2026-12-27T07:10:56.802Z",
+      "checked_at": "2026-12-28T08:05:12.568Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -146,7 +159,7 @@
       "consecutive_failures": 0
     },
     "n8n": {
-      "checked_at": "2026-12-27T07:10:56.836Z",
+      "checked_at": "2026-12-28T08:05:12.594Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -159,7 +172,7 @@
       "consecutive_failures": 0
     },
     "nimble": {
-      "checked_at": "2026-12-27T07:10:56.852Z",
+      "checked_at": "2026-12-28T08:05:12.644Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -167,7 +180,7 @@
       "consecutive_failures": 0
     },
     "ocr-space": {
-      "checked_at": "2026-12-27T07:10:56.870Z",
+      "checked_at": "2026-12-28T08:05:12.701Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -180,7 +193,7 @@
       "consecutive_failures": 0
     },
     "orkas": {
-      "checked_at": "2026-12-27T07:10:57.018Z",
+      "checked_at": "2026-12-28T08:05:12.763Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -188,7 +201,7 @@
       "consecutive_failures": 0
     },
     "parallel-ai": {
-      "checked_at": "2026-12-27T07:10:57.058Z",
+      "checked_at": "2026-12-28T08:05:12.777Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -201,7 +214,7 @@
       "consecutive_failures": 0
     },
     "remynd": {
-      "checked_at": "2026-12-27T07:10:57.083Z",
+      "checked_at": "2026-12-28T08:05:12.846Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -209,7 +222,7 @@
       "consecutive_failures": 0
     },
     "serpapi": {
-      "checked_at": "2026-12-27T07:10:57.109Z",
+      "checked_at": "2026-12-28T08:05:12.868Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -217,7 +230,7 @@
       "consecutive_failures": 0
     },
     "tavily": {
-      "checked_at": "2026-12-27T07:10:57.124Z",
+      "checked_at": "2026-12-28T08:05:12.905Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -230,7 +243,7 @@
       "consecutive_failures": 0
     },
     "webscraping-ai": {
-      "checked_at": "2026-12-27T07:10:57.227Z",
+      "checked_at": "2026-12-28T08:05:12.945Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -238,7 +251,7 @@
       "consecutive_failures": 0
     },
     "windmill": {
-      "checked_at": "2026-12-27T07:10:57.264Z",
+      "checked_at": "2026-12-28T08:05:12.956Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -246,7 +259,7 @@
       "consecutive_failures": 0
     },
     "xfeedapi": {
-      "checked_at": "2026-12-27T07:10:57.316Z",
+      "checked_at": "2026-12-28T08:05:12.963Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -254,7 +267,7 @@
       "consecutive_failures": 0
     },
     "60db": {
-      "checked_at": "2026-12-27T07:10:57.337Z",
+      "checked_at": "2026-12-28T08:05:13.003Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -267,7 +280,7 @@
       "consecutive_failures": 0
     },
     "assemblyai": {
-      "checked_at": "2026-12-27T07:10:57.350Z",
+      "checked_at": "2026-12-28T08:05:13.055Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -280,7 +293,7 @@
       "consecutive_failures": 0
     },
     "audio-visualizer-online-transcriber": {
-      "checked_at": "2026-12-27T07:10:57.425Z",
+      "checked_at": "2026-12-28T08:05:13.071Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -293,7 +306,7 @@
       "consecutive_failures": 0
     },
     "cartesia": {
-      "checked_at": "2026-12-27T07:10:57.451Z",
+      "checked_at": "2026-12-28T08:05:13.114Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -306,7 +319,7 @@
       "consecutive_failures": 0
     },
     "chatterbox": {
-      "checked_at": "2026-12-27T07:10:57.495Z",
+      "checked_at": "2026-12-28T08:05:13.196Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -314,7 +327,7 @@
       "consecutive_failures": 0
     },
     "cue-by-sophon": {
-      "checked_at": "2026-12-27T07:10:57.576Z",
+      "checked_at": "2026-12-28T08:05:13.235Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -327,7 +340,7 @@
       "consecutive_failures": 0
     },
     "deepgram": {
-      "checked_at": "2026-12-27T07:10:57.826Z",
+      "checked_at": "2026-12-28T08:05:13.296Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -340,7 +353,7 @@
       "consecutive_failures": 0
     },
     "elevenlabs": {
-      "checked_at": "2026-12-27T07:10:57.887Z",
+      "checked_at": "2026-12-28T08:05:13.341Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -353,7 +366,7 @@
       "consecutive_failures": 0
     },
     "faster-whisper": {
-      "checked_at": "2026-12-27T07:10:57.906Z",
+      "checked_at": "2026-12-28T08:05:13.346Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -361,7 +374,7 @@
       "consecutive_failures": 0
     },
     "firevoice": {
-      "checked_at": "2026-12-27T07:10:58.016Z",
+      "checked_at": "2026-12-28T08:05:13.425Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -369,7 +382,7 @@
       "consecutive_failures": 0
     },
     "fish-audio": {
-      "checked_at": "2026-12-27T07:10:58.072Z",
+      "checked_at": "2026-12-28T08:05:13.484Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -377,7 +390,7 @@
       "consecutive_failures": 0
     },
     "gladia": {
-      "checked_at": "2026-12-27T07:10:58.096Z",
+      "checked_at": "2026-12-28T08:05:13.532Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -390,7 +403,7 @@
       "consecutive_failures": 0
     },
     "google-flow-music": {
-      "checked_at": "2026-12-27T07:10:58.222Z",
+      "checked_at": "2026-12-28T08:05:13.558Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -398,7 +411,7 @@
       "consecutive_failures": 0
     },
     "minimax-audio": {
-      "checked_at": "2026-12-27T07:10:58.252Z",
+      "checked_at": "2026-12-28T08:05:13.623Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -406,7 +419,7 @@
       "consecutive_failures": 0
     },
     "narrata": {
-      "checked_at": "2026-12-27T07:10:58.275Z",
+      "checked_at": "2026-12-28T08:05:13.667Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -414,7 +427,7 @@
       "consecutive_failures": 0
     },
     "neutts": {
-      "checked_at": "2026-12-27T07:10:58.385Z",
+      "checked_at": "2026-12-28T08:05:13.705Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -422,7 +435,7 @@
       "consecutive_failures": 0
     },
     "orpheus-tts": {
-      "checked_at": "2026-12-27T07:10:58.585Z",
+      "checked_at": "2026-12-28T08:05:13.849Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -430,7 +443,7 @@
       "consecutive_failures": 0
     },
     "qwen3-tts": {
-      "checked_at": "2026-12-27T07:10:58.634Z",
+      "checked_at": "2026-12-28T08:05:13.873Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -438,7 +451,7 @@
       "consecutive_failures": 0
     },
     "sarvam": {
-      "checked_at": "2026-12-27T07:10:58.639Z",
+      "checked_at": "2026-12-28T08:05:13.973Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -446,7 +459,7 @@
       "consecutive_failures": 0
     },
     "speechmatics": {
-      "checked_at": "2026-12-27T07:10:58.642Z",
+      "checked_at": "2026-12-28T08:05:14.129Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -459,7 +472,7 @@
       "consecutive_failures": 0
     },
     "suno": {
-      "checked_at": "2026-12-27T07:10:58.670Z",
+      "checked_at": "2026-12-28T08:05:14.214Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -472,7 +485,7 @@
       "consecutive_failures": 0
     },
     "ttsmaker": {
-      "checked_at": "2026-12-27T07:10:58.740Z",
+      "checked_at": "2026-12-28T08:05:14.223Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -480,7 +493,7 @@
       "consecutive_failures": 0
     },
     "whisper": {
-      "checked_at": "2026-12-27T07:10:58.876Z",
+      "checked_at": "2026-12-28T08:05:14.255Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -488,7 +501,7 @@
       "consecutive_failures": 0
     },
     "alook": {
-      "checked_at": "2026-12-27T07:10:58.902Z",
+      "checked_at": "2026-12-28T08:05:14.257Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -501,7 +514,7 @@
       "consecutive_failures": 0
     },
     "chatgpt": {
-      "checked_at": "2026-12-27T07:10:58.904Z",
+      "checked_at": "2026-12-28T08:05:14.301Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -514,7 +527,7 @@
       "consecutive_failures": 0
     },
     "claude": {
-      "checked_at": "2026-12-27T07:10:59.001Z",
+      "checked_at": "2026-12-28T08:05:14.419Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -522,7 +535,7 @@
       "consecutive_failures": 0
     },
     "deepseek-chat": {
-      "checked_at": "2026-12-27T07:10:59.079Z",
+      "checked_at": "2026-12-28T08:05:14.476Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -530,7 +543,7 @@
       "consecutive_failures": 0
     },
     "duck-ai": {
-      "checked_at": "2026-12-27T07:10:59.165Z",
+      "checked_at": "2026-12-28T08:05:14.504Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -538,7 +551,7 @@
       "consecutive_failures": 0
     },
     "freebuff": {
-      "checked_at": "2026-12-27T07:10:59.196Z",
+      "checked_at": "2026-12-28T08:05:14.578Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -551,16 +564,16 @@
       "consecutive_failures": 0
     },
     "gemini-app": {
-      "checked_at": "2026-12-27T07:10:59.207Z",
+      "checked_at": "2026-12-28T08:05:14.592Z",
       "url": {
         "code": 0,
         "kind": "error",
         "error": "UND_ERR_HEADERS_OVERFLOW"
       },
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     "grok": {
-      "checked_at": "2026-12-27T07:10:59.212Z",
+      "checked_at": "2026-12-28T08:05:14.664Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -568,7 +581,7 @@
       "consecutive_failures": 0
     },
     "jivam-ai": {
-      "checked_at": "2026-12-27T07:10:59.281Z",
+      "checked_at": "2026-12-28T08:05:14.685Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -576,7 +589,7 @@
       "consecutive_failures": 0
     },
     "kimi": {
-      "checked_at": "2026-12-27T07:10:59.295Z",
+      "checked_at": "2026-12-28T08:05:14.741Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -584,7 +597,7 @@
       "consecutive_failures": 0
     },
     "le-chat": {
-      "checked_at": "2026-12-27T07:10:59.314Z",
+      "checked_at": "2026-12-28T08:05:14.820Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -597,7 +610,7 @@
       "consecutive_failures": 0
     },
     "lille": {
-      "checked_at": "2026-12-27T07:10:59.530Z",
+      "checked_at": "2026-12-28T08:05:14.864Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -605,7 +618,7 @@
       "consecutive_failures": 0
     },
     "lmarena": {
-      "checked_at": "2026-12-27T07:10:59.536Z",
+      "checked_at": "2026-12-28T08:05:14.881Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -613,7 +626,7 @@
       "consecutive_failures": 0
     },
     "meta-ai": {
-      "checked_at": "2026-12-27T07:10:59.586Z",
+      "checked_at": "2026-12-28T08:05:14.900Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -621,7 +634,7 @@
       "consecutive_failures": 0
     },
     "microsoft-copilot": {
-      "checked_at": "2026-12-27T07:10:59.695Z",
+      "checked_at": "2026-12-28T08:05:14.931Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -629,23 +642,23 @@
       "consecutive_failures": 0
     },
     "perplexity": {
-      "checked_at": "2026-12-27T07:10:59.763Z",
+      "checked_at": "2026-12-28T08:05:14.979Z",
       "url": {
-        "code": 200,
-        "kind": "ok"
+        "code": 403,
+        "kind": "blocked"
       },
       "consecutive_failures": 0
     },
     "poe": {
-      "checked_at": "2026-12-27T07:10:59.781Z",
+      "checked_at": "2026-12-28T08:05:15.086Z",
       "url": {
-        "code": 200,
-        "kind": "ok"
+        "code": 403,
+        "kind": "blocked"
       },
       "consecutive_failures": 0
     },
     "qwen-chat": {
-      "checked_at": "2026-12-27T07:10:59.878Z",
+      "checked_at": "2026-12-28T08:05:15.105Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -653,7 +666,7 @@
       "consecutive_failures": 0
     },
     "seb-ai": {
-      "checked_at": "2026-12-27T07:10:59.898Z",
+      "checked_at": "2026-12-28T08:05:15.251Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -666,7 +679,7 @@
       "consecutive_failures": 0
     },
     "z-ai-chat": {
-      "checked_at": "2026-12-27T07:10:59.927Z",
+      "checked_at": "2026-12-28T08:05:15.266Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -674,7 +687,7 @@
       "consecutive_failures": 0
     },
     "a7s-builder": {
-      "checked_at": "2026-12-27T07:10:59.961Z",
+      "checked_at": "2026-12-28T08:05:15.322Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -682,7 +695,7 @@
       "consecutive_failures": 0
     },
     "aider": {
-      "checked_at": "2026-12-27T07:11:00.243Z",
+      "checked_at": "2026-12-28T08:05:15.388Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -690,7 +703,7 @@
       "consecutive_failures": 0
     },
     "amazon-q-developer": {
-      "checked_at": "2026-12-27T07:11:00.305Z",
+      "checked_at": "2026-12-28T08:05:15.391Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -698,7 +711,7 @@
       "consecutive_failures": 0
     },
     "bolt-new": {
-      "checked_at": "2026-12-27T07:11:00.419Z",
+      "checked_at": "2026-12-28T08:05:15.599Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -706,7 +719,7 @@
       "consecutive_failures": 0
     },
     "cline": {
-      "checked_at": "2026-12-27T07:11:00.436Z",
+      "checked_at": "2026-12-28T08:05:15.670Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -714,7 +727,7 @@
       "consecutive_failures": 0
     },
     "coderabbit": {
-      "checked_at": "2026-12-27T07:11:00.569Z",
+      "checked_at": "2026-12-28T08:05:15.730Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -722,7 +735,7 @@
       "consecutive_failures": 0
     },
     "continue": {
-      "checked_at": "2026-12-27T07:11:00.573Z",
+      "checked_at": "2026-12-28T08:05:15.797Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -730,7 +743,7 @@
       "consecutive_failures": 0
     },
     "cubic": {
-      "checked_at": "2026-12-27T07:11:00.661Z",
+      "checked_at": "2026-12-28T08:05:15.829Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -738,7 +751,7 @@
       "consecutive_failures": 0
     },
     "ellipsis": {
-      "checked_at": "2026-12-27T07:11:00.803Z",
+      "checked_at": "2026-12-28T08:05:15.886Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -746,7 +759,7 @@
       "consecutive_failures": 0
     },
     "factory": {
-      "checked_at": "2026-12-27T07:11:00.818Z",
+      "checked_at": "2026-12-28T08:05:15.971Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -754,7 +767,7 @@
       "consecutive_failures": 0
     },
     "github-copilot-free": {
-      "checked_at": "2026-12-27T07:11:00.863Z",
+      "checked_at": "2026-12-28T08:05:16.048Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -762,7 +775,7 @@
       "consecutive_failures": 0
     },
     "github-copilot-pro-oss": {
-      "checked_at": "2026-12-27T07:11:00.864Z",
+      "checked_at": "2026-12-28T08:05:16.072Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -770,7 +783,7 @@
       "consecutive_failures": 0
     },
     "goose": {
-      "checked_at": "2026-12-27T07:11:00.946Z",
+      "checked_at": "2026-12-28T08:05:16.081Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -778,7 +791,7 @@
       "consecutive_failures": 0
     },
     "greptile": {
-      "checked_at": "2026-12-27T07:11:00.972Z",
+      "checked_at": "2026-12-28T08:05:16.173Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -786,7 +799,7 @@
       "consecutive_failures": 0
     },
     "jetbrains-ai": {
-      "checked_at": "2026-12-27T07:11:00.991Z",
+      "checked_at": "2026-12-28T08:05:16.175Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -794,7 +807,7 @@
       "consecutive_failures": 0
     },
     "jetbrains-oss": {
-      "checked_at": "2026-12-27T07:11:01.013Z",
+      "checked_at": "2026-12-28T08:05:16.179Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -802,7 +815,7 @@
       "consecutive_failures": 0
     },
     "jules": {
-      "checked_at": "2026-12-27T07:11:01.021Z",
+      "checked_at": "2026-12-28T08:05:16.196Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -810,7 +823,7 @@
       "consecutive_failures": 0
     },
     "keploy": {
-      "checked_at": "2026-12-27T07:11:01.049Z",
+      "checked_at": "2026-12-28T08:05:16.276Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -818,7 +831,7 @@
       "consecutive_failures": 0
     },
     "kilo-code": {
-      "checked_at": "2026-12-27T07:11:01.112Z",
+      "checked_at": "2026-12-28T08:05:16.282Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -826,7 +839,7 @@
       "consecutive_failures": 0
     },
     "kiro": {
-      "checked_at": "2026-12-27T07:11:01.188Z",
+      "checked_at": "2026-12-28T08:05:16.307Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -834,7 +847,7 @@
       "consecutive_failures": 0
     },
     "lovable": {
-      "checked_at": "2026-12-27T07:11:01.242Z",
+      "checked_at": "2026-12-28T08:05:16.334Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -842,7 +855,7 @@
       "consecutive_failures": 0
     },
     "mel": {
-      "checked_at": "2026-12-27T07:11:01.271Z",
+      "checked_at": "2026-12-28T08:05:16.371Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -855,7 +868,7 @@
       "consecutive_failures": 0
     },
     "mimo-code": {
-      "checked_at": "2026-12-27T07:11:01.411Z",
+      "checked_at": "2026-12-28T08:05:16.374Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -863,7 +876,7 @@
       "consecutive_failures": 0
     },
     "opencode": {
-      "checked_at": "2026-12-27T07:11:01.413Z",
+      "checked_at": "2026-12-28T08:05:16.375Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -871,7 +884,15 @@
       "consecutive_failures": 0
     },
     "openhands": {
-      "checked_at": "2026-12-27T07:11:01.425Z",
+      "checked_at": "2026-12-28T08:05:16.420Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "consecutive_failures": 0
+    },
+    "orbi": {
+      "checked_at": "2026-12-28T08:05:16.422Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -879,7 +900,7 @@
       "consecutive_failures": 0
     },
     "pullfrog": {
-      "checked_at": "2026-12-27T07:11:01.449Z",
+      "checked_at": "2026-12-28T08:05:16.566Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -887,7 +908,7 @@
       "consecutive_failures": 0
     },
     "qoder": {
-      "checked_at": "2026-12-27T07:11:01.517Z",
+      "checked_at": "2026-12-28T08:05:16.597Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -895,7 +916,7 @@
       "consecutive_failures": 0
     },
     "qodo": {
-      "checked_at": "2026-12-27T07:11:01.569Z",
+      "checked_at": "2026-12-28T08:05:16.609Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -903,7 +924,7 @@
       "consecutive_failures": 0
     },
     "qwen-code": {
-      "checked_at": "2026-12-27T07:11:01.652Z",
+      "checked_at": "2026-12-28T08:05:16.643Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -911,7 +932,7 @@
       "consecutive_failures": 0
     },
     "sonarcloud-oss": {
-      "checked_at": "2026-12-27T07:11:01.715Z",
+      "checked_at": "2026-12-28T08:05:16.678Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -919,7 +940,7 @@
       "consecutive_failures": 0
     },
     "testmu": {
-      "checked_at": "2026-12-27T07:11:01.765Z",
+      "checked_at": "2026-12-28T08:05:16.682Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -927,7 +948,7 @@
       "consecutive_failures": 0
     },
     "trae": {
-      "checked_at": "2026-12-27T07:11:01.783Z",
+      "checked_at": "2026-12-28T08:05:16.687Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -935,7 +956,7 @@
       "consecutive_failures": 0
     },
     "v0": {
-      "checked_at": "2026-12-27T07:11:01.818Z",
+      "checked_at": "2026-12-28T08:05:16.713Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -947,8 +968,21 @@
       },
       "consecutive_failures": 0
     },
+    "vortex": {
+      "checked_at": "2026-12-28T08:05:16.715Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "watch": {
+        "hash": "fb5aa822b461eb7c",
+        "changed": false,
+        "missing": []
+      },
+      "consecutive_failures": 0
+    },
     "warp": {
-      "checked_at": "2026-12-27T07:11:01.841Z",
+      "checked_at": "2026-12-28T08:05:16.738Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -956,7 +990,7 @@
       "consecutive_failures": 0
     },
     "what-the-diff": {
-      "checked_at": "2026-12-27T07:11:01.916Z",
+      "checked_at": "2026-12-28T08:05:16.907Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -964,7 +998,7 @@
       "consecutive_failures": 0
     },
     "windsurf-free": {
-      "checked_at": "2026-12-27T07:11:02.035Z",
+      "checked_at": "2026-12-28T08:05:16.923Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -977,7 +1011,7 @@
       "consecutive_failures": 0
     },
     "aws-activate": {
-      "checked_at": "2026-12-27T07:11:02.047Z",
+      "checked_at": "2026-12-28T08:05:16.990Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -985,7 +1019,7 @@
       "consecutive_failures": 0
     },
     "claude-oss": {
-      "checked_at": "2026-12-27T07:11:02.219Z",
+      "checked_at": "2026-12-28T08:05:17.051Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -993,7 +1027,7 @@
       "consecutive_failures": 0
     },
     "cloudflare-startups": {
-      "checked_at": "2026-12-27T07:11:02.271Z",
+      "checked_at": "2026-12-28T08:05:17.061Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1001,7 +1035,7 @@
       "consecutive_failures": 0
     },
     "github-student-pack": {
-      "checked_at": "2026-12-27T07:11:02.291Z",
+      "checked_at": "2026-12-28T08:05:17.099Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1009,7 +1043,7 @@
       "consecutive_failures": 0
     },
     "gmi-cloud-scale": {
-      "checked_at": "2026-12-27T07:11:02.370Z",
+      "checked_at": "2026-12-28T08:05:17.118Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1017,7 +1051,7 @@
       "consecutive_failures": 0
     },
     "google-for-startups-cloud": {
-      "checked_at": "2026-12-27T07:11:02.374Z",
+      "checked_at": "2026-12-28T08:05:17.233Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1025,7 +1059,7 @@
       "consecutive_failures": 0
     },
     "grok-startups": {
-      "checked_at": "2026-12-27T07:11:02.395Z",
+      "checked_at": "2026-12-28T08:05:17.249Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1033,7 +1067,7 @@
       "consecutive_failures": 0
     },
     "heroku-oss": {
-      "checked_at": "2026-12-27T07:11:02.446Z",
+      "checked_at": "2026-12-28T08:05:17.291Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1041,7 +1075,7 @@
       "consecutive_failures": 0
     },
     "indent": {
-      "checked_at": "2026-12-27T07:11:02.471Z",
+      "checked_at": "2026-12-28T08:05:17.300Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1049,7 +1083,7 @@
       "consecutive_failures": 0
     },
     "microsoft-for-startups": {
-      "checked_at": "2026-12-27T07:11:02.541Z",
+      "checked_at": "2026-12-28T08:05:17.338Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1057,7 +1091,7 @@
       "consecutive_failures": 0
     },
     "nvidia-inception": {
-      "checked_at": "2026-12-27T07:11:02.597Z",
+      "checked_at": "2026-12-28T08:05:17.350Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1065,7 +1099,7 @@
       "consecutive_failures": 0
     },
     "ona-oss": {
-      "checked_at": "2026-12-27T07:11:02.661Z",
+      "checked_at": "2026-12-28T08:05:17.366Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1073,7 +1107,7 @@
       "consecutive_failures": 0
     },
     "openai-codex-oss": {
-      "checked_at": "2026-12-27T07:11:02.664Z",
+      "checked_at": "2026-12-28T08:05:17.383Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1081,7 +1115,7 @@
       "consecutive_failures": 0
     },
     "oracle-cloud": {
-      "checked_at": "2026-12-27T07:11:02.715Z",
+      "checked_at": "2026-12-28T08:05:17.416Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1089,7 +1123,7 @@
       "consecutive_failures": 0
     },
     "render-startups": {
-      "checked_at": "2026-12-27T07:11:02.742Z",
+      "checked_at": "2026-12-28T08:05:17.447Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1097,7 +1131,7 @@
       "consecutive_failures": 0
     },
     "upcloud": {
-      "checked_at": "2026-12-27T07:11:02.743Z",
+      "checked_at": "2026-12-28T08:05:17.458Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -1105,7 +1139,7 @@
       "consecutive_failures": 0
     },
     "chroma": {
-      "checked_at": "2026-12-27T07:11:02.763Z",
+      "checked_at": "2026-12-28T08:05:17.462Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1113,7 +1147,7 @@
       "consecutive_failures": 0
     },
     "gemini-embedding": {
-      "checked_at": "2026-12-27T07:11:02.860Z",
+      "checked_at": "2026-12-28T08:05:17.513Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1121,7 +1155,7 @@
       "consecutive_failures": 0
     },
     "jina-embeddings": {
-      "checked_at": "2026-12-27T07:11:02.862Z",
+      "checked_at": "2026-12-28T08:05:17.519Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1129,7 +1163,7 @@
       "consecutive_failures": 0
     },
     "llama-parse": {
-      "checked_at": "2026-12-27T07:11:02.907Z",
+      "checked_at": "2026-12-28T08:05:17.568Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1137,7 +1171,7 @@
       "consecutive_failures": 0
     },
     "mixedbread": {
-      "checked_at": "2026-12-27T07:11:02.909Z",
+      "checked_at": "2026-12-28T08:05:17.570Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1150,7 +1184,7 @@
       "consecutive_failures": 0
     },
     "mongodb-atlas": {
-      "checked_at": "2026-12-27T07:11:02.969Z",
+      "checked_at": "2026-12-28T08:05:17.683Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1158,7 +1192,7 @@
       "consecutive_failures": 0
     },
     "nomic-embed": {
-      "checked_at": "2026-12-27T07:11:03.057Z",
+      "checked_at": "2026-12-28T08:05:17.705Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1166,7 +1200,7 @@
       "consecutive_failures": 0
     },
     "pinecone": {
-      "checked_at": "2026-12-27T07:11:03.118Z",
+      "checked_at": "2026-12-28T08:05:17.828Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1174,7 +1208,7 @@
       "consecutive_failures": 0
     },
     "qdrant-cloud": {
-      "checked_at": "2026-12-27T07:11:03.210Z",
+      "checked_at": "2026-12-28T08:05:17.847Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1182,7 +1216,7 @@
       "consecutive_failures": 0
     },
     "supabase-pgvector": {
-      "checked_at": "2026-12-27T07:11:03.232Z",
+      "checked_at": "2026-12-28T08:05:17.870Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1190,7 +1224,7 @@
       "consecutive_failures": 0
     },
     "unstructured": {
-      "checked_at": "2026-12-27T07:11:03.321Z",
+      "checked_at": "2026-12-28T08:05:17.907Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1198,7 +1232,7 @@
       "consecutive_failures": 0
     },
     "upstash-vector": {
-      "checked_at": "2026-12-27T07:11:03.352Z",
+      "checked_at": "2026-12-28T08:05:17.953Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1211,7 +1245,7 @@
       "consecutive_failures": 0
     },
     "voyage-ai": {
-      "checked_at": "2026-12-27T07:11:03.375Z",
+      "checked_at": "2026-12-28T08:05:17.956Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1219,7 +1253,7 @@
       "consecutive_failures": 0
     },
     "weaviate": {
-      "checked_at": "2026-12-27T07:11:03.401Z",
+      "checked_at": "2026-12-28T08:05:18.111Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1227,7 +1261,7 @@
       "consecutive_failures": 0
     },
     "zilliz-cloud": {
-      "checked_at": "2026-12-27T07:11:03.406Z",
+      "checked_at": "2026-12-28T08:05:18.133Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1235,7 +1269,7 @@
       "consecutive_failures": 0
     },
     "9routerx": {
-      "checked_at": "2026-12-27T07:11:03.415Z",
+      "checked_at": "2026-12-28T08:05:18.135Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1243,7 +1277,7 @@
       "consecutive_failures": 0
     },
     "ai-panel": {
-      "checked_at": "2026-12-27T07:11:03.633Z",
+      "checked_at": "2026-12-28T08:05:18.193Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1251,7 +1285,7 @@
       "consecutive_failures": 0
     },
     "bifrost": {
-      "checked_at": "2026-12-27T07:11:03.657Z",
+      "checked_at": "2026-12-28T08:05:18.236Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1259,7 +1293,7 @@
       "consecutive_failures": 0
     },
     "dl-new": {
-      "checked_at": "2026-12-27T07:11:03.726Z",
+      "checked_at": "2026-12-28T08:05:18.342Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1272,7 +1306,7 @@
       "consecutive_failures": 0
     },
     "experiential-labs": {
-      "checked_at": "2026-12-27T07:11:03.778Z",
+      "checked_at": "2026-12-28T08:05:18.508Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1280,7 +1314,7 @@
       "consecutive_failures": 0
     },
     "freellmapi": {
-      "checked_at": "2026-12-27T07:11:03.803Z",
+      "checked_at": "2026-12-28T08:05:18.577Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1288,7 +1322,7 @@
       "consecutive_failures": 0
     },
     "litellm": {
-      "checked_at": "2026-12-27T07:11:03.858Z",
+      "checked_at": "2026-12-28T08:05:18.597Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1296,7 +1330,7 @@
       "consecutive_failures": 0
     },
     "manifest": {
-      "checked_at": "2026-12-27T07:11:03.881Z",
+      "checked_at": "2026-12-28T08:05:18.599Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1304,7 +1338,7 @@
       "consecutive_failures": 0
     },
     "omniroute": {
-      "checked_at": "2026-12-27T07:11:04.051Z",
+      "checked_at": "2026-12-28T08:05:18.711Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1317,7 +1351,7 @@
       "consecutive_failures": 0
     },
     "portkey-gateway": {
-      "checked_at": "2026-12-27T07:11:04.069Z",
+      "checked_at": "2026-12-28T08:05:18.743Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1325,7 +1359,7 @@
       "consecutive_failures": 0
     },
     "google-colab": {
-      "checked_at": "2026-12-27T07:11:04.124Z",
+      "checked_at": "2026-12-28T08:05:18.762Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1333,7 +1367,7 @@
       "consecutive_failures": 0
     },
     "hf-zerogpu": {
-      "checked_at": "2026-12-27T07:11:04.156Z",
+      "checked_at": "2026-12-28T08:05:18.807Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1341,7 +1375,7 @@
       "consecutive_failures": 0
     },
     "hpc-ai": {
-      "checked_at": "2026-12-27T07:11:04.241Z",
+      "checked_at": "2026-12-28T08:05:18.970Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1349,7 +1383,7 @@
       "consecutive_failures": 0
     },
     "kaggle-notebooks": {
-      "checked_at": "2026-12-27T07:11:04.307Z",
+      "checked_at": "2026-12-28T08:05:18.979Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1357,7 +1391,7 @@
       "consecutive_failures": 0
     },
     "lightning-ai": {
-      "checked_at": "2026-12-27T07:11:04.365Z",
+      "checked_at": "2026-12-28T08:05:19.005Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1365,7 +1399,7 @@
       "consecutive_failures": 0
     },
     "modal": {
-      "checked_at": "2026-12-27T07:11:04.421Z",
+      "checked_at": "2026-12-28T08:05:19.077Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1378,7 +1412,7 @@
       "consecutive_failures": 0
     },
     "azion": {
-      "checked_at": "2026-12-27T07:11:04.544Z",
+      "checked_at": "2026-12-28T08:05:19.087Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1386,7 +1420,7 @@
       "consecutive_failures": 0
     },
     "cloudflare-workers": {
-      "checked_at": "2026-12-27T07:11:04.570Z",
+      "checked_at": "2026-12-28T08:05:19.154Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1394,7 +1428,7 @@
       "consecutive_failures": 0
     },
     "deno-deploy": {
-      "checked_at": "2026-12-27T07:11:04.578Z",
+      "checked_at": "2026-12-28T08:05:19.172Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1402,7 +1436,7 @@
       "consecutive_failures": 0
     },
     "hf-spaces": {
-      "checked_at": "2026-12-27T07:11:04.629Z",
+      "checked_at": "2026-12-28T08:05:19.252Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1410,7 +1444,7 @@
       "consecutive_failures": 0
     },
     "netlify-free": {
-      "checked_at": "2026-12-27T07:11:04.630Z",
+      "checked_at": "2026-12-28T08:05:19.257Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1418,7 +1452,7 @@
       "consecutive_failures": 0
     },
     "streamlit-cloud": {
-      "checked_at": "2026-12-27T07:11:04.798Z",
+      "checked_at": "2026-12-28T08:05:19.350Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1426,7 +1460,7 @@
       "consecutive_failures": 0
     },
     "vercel-hobby": {
-      "checked_at": "2026-12-27T07:11:04.891Z",
+      "checked_at": "2026-12-28T08:05:19.360Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1434,7 +1468,7 @@
       "consecutive_failures": 0
     },
     "adobe-firefly": {
-      "checked_at": "2026-12-27T07:11:04.963Z",
+      "checked_at": "2026-12-28T08:05:19.430Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1442,7 +1476,7 @@
       "consecutive_failures": 0
     },
     "ai-christmas": {
-      "checked_at": "2026-12-27T07:11:05.015Z",
+      "checked_at": "2026-12-28T08:05:19.436Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1450,7 +1484,7 @@
       "consecutive_failures": 0
     },
     "canva-ai": {
-      "checked_at": "2026-12-27T07:11:05.037Z",
+      "checked_at": "2026-12-28T08:05:19.450Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -1458,7 +1492,7 @@
       "consecutive_failures": 0
     },
     "chatgpt-images": {
-      "checked_at": "2026-12-27T07:11:05.050Z",
+      "checked_at": "2026-12-28T08:05:19.501Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1466,7 +1500,7 @@
       "consecutive_failures": 0
     },
     "comfyui": {
-      "checked_at": "2026-12-27T07:11:05.052Z",
+      "checked_at": "2026-12-28T08:05:19.538Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1474,7 +1508,7 @@
       "consecutive_failures": 0
     },
     "craiyon": {
-      "checked_at": "2026-12-27T07:11:05.154Z",
+      "checked_at": "2026-12-28T08:05:19.553Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -1482,20 +1516,20 @@
       "consecutive_failures": 0
     },
     "cv-cm-ai-image-generator": {
-      "checked_at": "2026-12-27T07:11:05.157Z",
+      "checked_at": "2026-12-28T08:05:19.557Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "2f68301d17a9df83",
+        "hash": "ec1e4fbb523e3095",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "dreamina-image": {
-      "checked_at": "2026-12-27T07:11:05.178Z",
+      "checked_at": "2026-12-28T08:05:19.591Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1503,20 +1537,20 @@
       "consecutive_failures": 0
     },
     "e-labs-image": {
-      "checked_at": "2026-12-27T07:11:05.233Z",
+      "checked_at": "2026-12-28T08:05:19.665Z",
       "url": {
         "code": 403,
         "kind": "blocked"
       },
       "watch": {
-        "hash": "479daed2e9583e6a",
+        "hash": "4fa6b7d9434d9cad",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "flux-open": {
-      "checked_at": "2026-12-27T07:11:05.274Z",
+      "checked_at": "2026-12-28T08:05:19.725Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1524,16 +1558,16 @@
       "consecutive_failures": 0
     },
     "gemini-image": {
-      "checked_at": "2026-12-27T07:11:05.350Z",
+      "checked_at": "2026-12-28T08:05:19.728Z",
       "url": {
         "code": 0,
         "kind": "error",
         "error": "UND_ERR_HEADERS_OVERFLOW"
       },
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     "imgai": {
-      "checked_at": "2026-12-27T07:11:05.393Z",
+      "checked_at": "2026-12-28T08:05:19.748Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1541,7 +1575,7 @@
       "consecutive_failures": 0
     },
     "krea-image": {
-      "checked_at": "2026-12-27T07:11:05.506Z",
+      "checked_at": "2026-12-28T08:05:19.882Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1549,7 +1583,7 @@
       "consecutive_failures": 0
     },
     "leonardo": {
-      "checked_at": "2026-12-27T07:11:05.586Z",
+      "checked_at": "2026-12-28T08:05:19.905Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -1557,7 +1591,7 @@
       "consecutive_failures": 0
     },
     "microsoft-designer": {
-      "checked_at": "2026-12-27T07:11:05.645Z",
+      "checked_at": "2026-12-28T08:05:19.956Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1565,7 +1599,7 @@
       "consecutive_failures": 0
     },
     "perchance": {
-      "checked_at": "2026-12-27T07:11:05.649Z",
+      "checked_at": "2026-12-28T08:05:19.957Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -1573,7 +1607,7 @@
       "consecutive_failures": 0
     },
     "photoroom-api": {
-      "checked_at": "2026-12-27T07:11:05.702Z",
+      "checked_at": "2026-12-28T08:05:20.016Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1586,7 +1620,7 @@
       "consecutive_failures": 0
     },
     "pollinations-image": {
-      "checked_at": "2026-12-27T07:11:05.725Z",
+      "checked_at": "2026-12-28T08:05:20.020Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1594,7 +1628,7 @@
       "consecutive_failures": 0
     },
     "runware": {
-      "checked_at": "2026-12-27T07:11:05.743Z",
+      "checked_at": "2026-12-28T08:05:20.070Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1607,7 +1641,7 @@
       "consecutive_failures": 0
     },
     "sightengine": {
-      "checked_at": "2026-12-27T07:11:05.769Z",
+      "checked_at": "2026-12-28T08:05:20.079Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1615,7 +1649,7 @@
       "consecutive_failures": 0
     },
     "tattoo-stencil-online": {
-      "checked_at": "2026-12-27T07:11:05.885Z",
+      "checked_at": "2026-12-28T08:05:20.090Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1628,20 +1662,20 @@
       "consecutive_failures": 0
     },
     "veselo-tools": {
-      "checked_at": "2026-12-27T07:11:05.928Z",
+      "checked_at": "2026-12-28T08:05:20.099Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "22a9696bfab95fcc",
-        "changed": false,
+        "hash": "ea1fae0767aa2722",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "z-image": {
-      "checked_at": "2026-12-27T07:11:05.972Z",
+      "checked_at": "2026-12-28T08:05:20.129Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1649,7 +1683,7 @@
       "consecutive_failures": 0
     },
     "100milionseek": {
-      "checked_at": "2026-12-27T07:11:05.978Z",
+      "checked_at": "2026-12-28T08:05:20.129Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1662,7 +1696,7 @@
       "consecutive_failures": 0
     },
     "aethercomputee": {
-      "checked_at": "2026-12-27T07:11:05.994Z",
+      "checked_at": "2026-12-28T08:05:20.346Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1674,7 +1708,7 @@
       "consecutive_failures": 0
     },
     "agnes-ai": {
-      "checked_at": "2026-12-27T07:11:06.330Z",
+      "checked_at": "2026-12-28T08:05:20.453Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1682,7 +1716,7 @@
       "consecutive_failures": 0
     },
     "ai-horde": {
-      "checked_at": "2026-12-27T07:11:06.408Z",
+      "checked_at": "2026-12-28T08:05:20.662Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1695,7 +1729,7 @@
       "consecutive_failures": 0
     },
     "ai21": {
-      "checked_at": "2026-12-27T07:11:06.660Z",
+      "checked_at": "2026-12-28T08:05:20.682Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1708,20 +1742,20 @@
       "consecutive_failures": 0
     },
     "aihubmix": {
-      "checked_at": "2026-12-27T07:11:06.707Z",
+      "checked_at": "2026-12-28T08:05:20.713Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "f21654b960f99ce4",
+        "hash": "a83c87dc3969f55d",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "aion-labs": {
-      "checked_at": "2026-12-27T07:11:06.870Z",
+      "checked_at": "2026-12-28T08:05:20.728Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1734,7 +1768,7 @@
       "consecutive_failures": 0
     },
     "alibaba-model-studio": {
-      "checked_at": "2026-12-27T07:11:07.087Z",
+      "checked_at": "2026-12-28T08:05:20.959Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1747,7 +1781,7 @@
       "consecutive_failures": 0
     },
     "amd-token-lab": {
-      "checked_at": "2026-12-27T07:11:07.179Z",
+      "checked_at": "2026-12-28T08:05:21.089Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1760,7 +1794,7 @@
       "consecutive_failures": 0
     },
     "ant-digital-dtmaas": {
-      "checked_at": "2026-12-27T07:11:07.336Z",
+      "checked_at": "2026-12-28T08:05:21.091Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1768,7 +1802,7 @@
       "consecutive_failures": 0
     },
     "anyapi": {
-      "checked_at": "2026-12-27T07:11:07.390Z",
+      "checked_at": "2026-12-28T08:05:21.461Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1781,7 +1815,7 @@
       "consecutive_failures": 0
     },
     "api-airforce": {
-      "checked_at": "2026-12-27T07:11:07.509Z",
+      "checked_at": "2026-12-28T08:05:21.596Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1798,7 +1832,7 @@
       "consecutive_failures": 0
     },
     "axforge": {
-      "checked_at": "2026-12-27T07:11:07.530Z",
+      "checked_at": "2026-12-28T08:05:21.834Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1811,7 +1845,7 @@
       "consecutive_failures": 0
     },
     "baichuan-ai": {
-      "checked_at": "2026-12-27T07:11:07.542Z",
+      "checked_at": "2026-12-28T08:05:21.970Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1824,7 +1858,7 @@
       "consecutive_failures": 0
     },
     "baidu-qianfan": {
-      "checked_at": "2026-12-27T07:11:08.164Z",
+      "checked_at": "2026-12-28T08:05:22.147Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1832,20 +1866,20 @@
       "consecutive_failures": 0
     },
     "baseten": {
-      "checked_at": "2026-12-27T07:11:08.271Z",
+      "checked_at": "2026-12-28T08:05:22.168Z",
       "url": {
         "code": 202,
         "kind": "ok"
       },
       "watch": {
-        "hash": "d6b2b0254682ba13",
-        "changed": false,
+        "hash": "c6d55acad835df3d",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "bazaarlink": {
-      "checked_at": "2026-12-27T07:11:08.371Z",
+      "checked_at": "2026-12-28T08:05:22.196Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1855,27 +1889,27 @@
         "kind": "ok"
       },
       "watch": {
-        "hash": "95c509cd89f30a6a",
+        "hash": "6b369a01676de6ba",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "bf16": {
-      "checked_at": "2026-12-27T07:11:08.947Z",
+      "checked_at": "2026-12-28T08:05:22.442Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "200d1d9193674338",
+        "hash": "c7b38b6086ddd6c7",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "blockrun": {
-      "checked_at": "2026-12-27T07:11:08.967Z",
+      "checked_at": "2026-12-28T08:05:22.609Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1892,7 +1926,7 @@
       "consecutive_failures": 0
     },
     "bytez": {
-      "checked_at": "2026-12-27T07:11:08.980Z",
+      "checked_at": "2026-12-28T08:05:22.864Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1900,35 +1934,20 @@
       "consecutive_failures": 0
     },
     "cerebras": {
-      "checked_at": "2026-12-27T07:11:09.522Z",
+      "checked_at": "2026-12-28T08:05:22.965Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "755726684753bdb9",
-        "changed": false,
+        "hash": "2141468714c4b44b",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
-    "cheapllm": {
-      "checked_at": "2026-12-27T07:11:10.040Z",
-      "url": {
-        "code": 200,
-        "kind": "ok"
-      },
-      "watch": {
-        "hash": "8e97599a2391c448",
-        "changed": true,
-        "missing": [
-          "is free with no hourly limit and needs no credit"
-        ]
-      },
-      "consecutive_failures": 0
-    },
     "clod": {
-      "checked_at": "2026-12-27T07:11:10.066Z",
+      "checked_at": "2026-12-28T08:05:23.084Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1943,7 +1962,7 @@
       "consecutive_failures": 0
     },
     "cloudflare-workers-ai": {
-      "checked_at": "2026-12-27T07:11:10.167Z",
+      "checked_at": "2026-12-28T08:05:23.102Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1956,7 +1975,7 @@
       "consecutive_failures": 0
     },
     "cohere": {
-      "checked_at": "2026-12-27T07:11:10.417Z",
+      "checked_at": "2026-12-28T08:05:23.105Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1969,7 +1988,7 @@
       "consecutive_failures": 0
     },
     "dahl-inference": {
-      "checked_at": "2026-12-27T07:11:10.451Z",
+      "checked_at": "2026-12-28T08:05:23.187Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1982,7 +2001,7 @@
       "consecutive_failures": 0
     },
     "deepl": {
-      "checked_at": "2026-12-27T07:11:10.590Z",
+      "checked_at": "2026-12-28T08:05:23.223Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -1990,46 +2009,46 @@
       "consecutive_failures": 0
     },
     "fireworks-ai": {
-      "checked_at": "2026-12-27T07:11:10.665Z",
+      "checked_at": "2026-12-28T08:05:23.273Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "f22b1d69f3e615dc",
-        "changed": false,
+        "hash": "58b4ccd391868ec4",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "free-ai": {
-      "checked_at": "2026-12-27T07:11:10.966Z",
+      "checked_at": "2026-12-28T08:05:23.390Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "13ceac80de2a4487",
+        "hash": "abb240c19641481b",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "freeinference": {
-      "checked_at": "2026-12-27T07:11:10.968Z",
+      "checked_at": "2026-12-28T08:05:23.514Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
         "hash": "29ac081153db319d",
-        "changed": true,
+        "changed": false,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "freepi": {
-      "checked_at": "2026-12-27T07:11:11.309Z",
+      "checked_at": "2026-12-28T08:05:23.686Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2042,7 +2061,7 @@
       "consecutive_failures": 0
     },
     "friendli-ai": {
-      "checked_at": "2026-12-27T07:11:11.314Z",
+      "checked_at": "2026-12-28T08:05:23.881Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2050,7 +2069,7 @@
       "consecutive_failures": 0
     },
     "gonka-broker": {
-      "checked_at": "2026-12-27T07:11:11.386Z",
+      "checked_at": "2026-12-28T08:05:23.961Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2067,7 +2086,7 @@
       "consecutive_failures": 0
     },
     "google-ai-studio": {
-      "checked_at": "2026-12-27T07:11:11.467Z",
+      "checked_at": "2026-12-28T08:05:24.043Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2080,7 +2099,7 @@
       "consecutive_failures": 0
     },
     "grexlabs": {
-      "checked_at": "2026-12-27T07:11:11.481Z",
+      "checked_at": "2026-12-28T08:05:24.154Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2097,7 +2116,7 @@
       "consecutive_failures": 0
     },
     "groq": {
-      "checked_at": "2026-12-27T07:11:11.483Z",
+      "checked_at": "2026-12-28T08:05:24.215Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2110,7 +2129,7 @@
       "consecutive_failures": 0
     },
     "ibm-watsonx-ai": {
-      "checked_at": "2026-12-27T07:11:11.529Z",
+      "checked_at": "2026-12-28T08:05:24.269Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2118,7 +2137,7 @@
       "consecutive_failures": 0
     },
     "inferbase": {
-      "checked_at": "2026-12-27T07:11:11.612Z",
+      "checked_at": "2026-12-28T08:05:24.320Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2126,7 +2145,7 @@
       "consecutive_failures": 0
     },
     "inference-net": {
-      "checked_at": "2026-12-27T07:11:11.723Z",
+      "checked_at": "2026-12-28T08:05:24.445Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2138,7 +2157,7 @@
       "consecutive_failures": 0
     },
     "infomaniak": {
-      "checked_at": "2026-12-27T07:11:11.774Z",
+      "checked_at": "2026-12-28T08:05:24.449Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2146,7 +2165,7 @@
       "consecutive_failures": 0
     },
     "inpherio": {
-      "checked_at": "2026-12-27T07:11:11.829Z",
+      "checked_at": "2026-12-28T08:05:24.483Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2156,14 +2175,14 @@
         "kind": "ok"
       },
       "watch": {
-        "hash": "611fc629046aeb98",
-        "changed": false,
+        "hash": "0c1d1fa138f44887",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "kado": {
-      "checked_at": "2026-12-27T07:11:11.849Z",
+      "checked_at": "2026-12-28T08:05:24.526Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2175,7 +2194,7 @@
       "consecutive_failures": 0
     },
     "kilo-gateway": {
-      "checked_at": "2026-12-27T07:11:11.880Z",
+      "checked_at": "2026-12-28T08:05:24.644Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2192,20 +2211,20 @@
       "consecutive_failures": 0
     },
     "kiosapi": {
-      "checked_at": "2026-12-27T07:11:11.939Z",
+      "checked_at": "2026-12-28T08:05:24.647Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "49e42ebee37332ba",
-        "changed": false,
+        "hash": "ec19ae3382ee9205",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "krafton-raon": {
-      "checked_at": "2026-12-27T07:11:12.450Z",
+      "checked_at": "2026-12-28T08:05:24.790Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2218,7 +2237,7 @@
       "consecutive_failures": 0
     },
     "llm-kiwi": {
-      "checked_at": "2026-12-27T07:11:12.621Z",
+      "checked_at": "2026-12-28T08:05:24.902Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -2231,22 +2250,22 @@
       "consecutive_failures": 0
     },
     "llmtr": {
-      "checked_at": "2026-12-27T07:11:13.026Z",
+      "checked_at": "2026-12-28T08:05:25.052Z",
       "url": {
-        "code": 200,
-        "kind": "ok"
+        "code": 0,
+        "kind": "error",
+        "error": "UND_ERR_CONNECT_TIMEOUT"
       },
       "watch": {
         "hash": "6f7b97373cc51168",
         "changed": false,
-        "missing": [
-          "LLMTR AI Gateway"
-        ]
+        "missing": [],
+        "fetch": "error"
       },
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     "meganova": {
-      "checked_at": "2026-12-27T07:11:13.137Z",
+      "checked_at": "2026-12-28T08:05:25.137Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2258,7 +2277,7 @@
       "consecutive_failures": 0
     },
     "megaseek": {
-      "checked_at": "2026-12-27T07:11:13.263Z",
+      "checked_at": "2026-12-28T08:05:25.221Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2266,7 +2285,7 @@
       "consecutive_failures": 0
     },
     "merkium": {
-      "checked_at": "2026-12-27T07:11:13.265Z",
+      "checked_at": "2026-12-28T08:05:25.303Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2279,7 +2298,7 @@
       "consecutive_failures": 0
     },
     "mixlayer": {
-      "checked_at": "2026-12-27T07:11:13.297Z",
+      "checked_at": "2026-12-28T08:05:25.326Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2292,7 +2311,7 @@
       "consecutive_failures": 0
     },
     "moark": {
-      "checked_at": "2026-12-27T07:11:13.323Z",
+      "checked_at": "2026-12-28T08:05:25.546Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2300,7 +2319,7 @@
       "consecutive_failures": 0
     },
     "modelscope": {
-      "checked_at": "2026-12-27T07:11:13.423Z",
+      "checked_at": "2026-12-28T08:05:25.639Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2308,20 +2327,20 @@
       "consecutive_failures": 0
     },
     "munito": {
-      "checked_at": "2026-12-27T07:11:13.428Z",
+      "checked_at": "2026-12-28T08:05:26.026Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
         "hash": "71482538db4928e3",
-        "changed": true,
+        "changed": false,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "nebius": {
-      "checked_at": "2026-12-27T07:11:13.761Z",
+      "checked_at": "2026-12-28T08:05:26.141Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -2329,7 +2348,7 @@
       "consecutive_failures": 0
     },
     "nlp-cloud": {
-      "checked_at": "2026-12-27T07:11:14.149Z",
+      "checked_at": "2026-12-28T08:05:26.143Z",
       "url": {
         "code": 403,
         "kind": "blocked"
@@ -2342,7 +2361,7 @@
       "consecutive_failures": 0
     },
     "nous-portal": {
-      "checked_at": "2026-12-27T07:11:14.405Z",
+      "checked_at": "2026-12-28T08:05:26.192Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2350,20 +2369,20 @@
       "consecutive_failures": 0
     },
     "novai": {
-      "checked_at": "2026-12-27T07:11:14.465Z",
+      "checked_at": "2026-12-28T08:05:26.256Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "cb1d2d12b97b07a4",
+        "hash": "9d2441aa73f69e37",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "novita": {
-      "checked_at": "2026-12-27T07:11:14.546Z",
+      "checked_at": "2026-12-28T08:05:26.293Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2371,20 +2390,20 @@
       "consecutive_failures": 0
     },
     "nvidia-nim": {
-      "checked_at": "2026-12-27T07:11:14.552Z",
+      "checked_at": "2026-12-28T08:05:26.380Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
         "hash": "3a11fd49f182d13f",
-        "changed": true,
+        "changed": false,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "opencode-zen": {
-      "checked_at": "2026-12-27T07:11:14.677Z",
+      "checked_at": "2026-12-28T08:05:26.824Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2397,20 +2416,20 @@
       "consecutive_failures": 0
     },
     "openrouter-free": {
-      "checked_at": "2026-12-27T07:11:14.681Z",
+      "checked_at": "2026-12-28T08:05:26.830Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "5a0b596ebbf79208",
+        "hash": "09772799111f8703",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "opentyphoon": {
-      "checked_at": "2026-12-27T07:11:14.870Z",
+      "checked_at": "2026-12-28T08:05:26.938Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2423,7 +2442,7 @@
       "consecutive_failures": 0
     },
     "opper": {
-      "checked_at": "2026-12-27T07:11:14.875Z",
+      "checked_at": "2026-12-28T08:05:27.025Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2436,7 +2455,7 @@
       "consecutive_failures": 0
     },
     "orcarouter": {
-      "checked_at": "2026-12-27T07:11:15.014Z",
+      "checked_at": "2026-12-28T08:05:27.062Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2444,7 +2463,7 @@
       "consecutive_failures": 0
     },
     "ovhcloud-ai-endpoints": {
-      "checked_at": "2026-12-27T07:11:15.065Z",
+      "checked_at": "2026-12-28T08:05:27.156Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2461,7 +2480,7 @@
       "consecutive_failures": 0
     },
     "plamo": {
-      "checked_at": "2026-12-27T07:11:15.130Z",
+      "checked_at": "2026-12-28T08:05:27.382Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2469,7 +2488,7 @@
       "consecutive_failures": 0
     },
     "plugsky": {
-      "checked_at": "2026-12-27T07:11:15.256Z",
+      "checked_at": "2026-12-28T08:05:27.404Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2486,7 +2505,7 @@
       "consecutive_failures": 0
     },
     "pollinations-text": {
-      "checked_at": "2026-12-27T07:11:15.335Z",
+      "checked_at": "2026-12-28T08:05:27.469Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2494,7 +2513,7 @@
       "consecutive_failures": 0
     },
     "puter": {
-      "checked_at": "2026-12-27T07:11:15.368Z",
+      "checked_at": "2026-12-28T08:05:27.632Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2502,7 +2521,7 @@
       "consecutive_failures": 0
     },
     "regolo-ai": {
-      "checked_at": "2026-12-27T07:11:15.583Z",
+      "checked_at": "2026-12-28T08:05:27.643Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2515,7 +2534,7 @@
       "consecutive_failures": 0
     },
     "replicate": {
-      "checked_at": "2026-12-27T07:11:15.605Z",
+      "checked_at": "2026-12-28T08:05:27.656Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2528,7 +2547,7 @@
       "consecutive_failures": 0
     },
     "requesty": {
-      "checked_at": "2026-12-27T07:11:15.654Z",
+      "checked_at": "2026-12-28T08:05:27.664Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2538,27 +2557,27 @@
         "kind": "ok"
       },
       "watch": {
-        "hash": "78bad5397fdb3fc7",
-        "changed": false,
+        "hash": "a82f1455cfcb9cdf",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "routeway": {
-      "checked_at": "2026-12-27T07:11:15.876Z",
+      "checked_at": "2026-12-28T08:05:28.528Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "f800c51a850fe9fb",
-        "changed": false,
+        "hash": "7f9088c8d7bae355",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "sail-research": {
-      "checked_at": "2026-12-27T07:11:16.447Z",
+      "checked_at": "2026-12-28T08:05:28.612Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2566,33 +2585,33 @@
       "consecutive_failures": 0
     },
     "sambanova": {
-      "checked_at": "2026-12-27T07:11:16.689Z",
+      "checked_at": "2026-12-28T08:05:28.690Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "6b63b0c650b3fd27",
-        "changed": false,
+        "hash": "0d23bc3182ea15bf",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "scaleway-generative-apis": {
-      "checked_at": "2026-12-27T07:11:16.722Z",
+      "checked_at": "2026-12-28T08:05:28.790Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
         "hash": "fab59a34e2d15963",
-        "changed": true,
+        "changed": false,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "sea-lion": {
-      "checked_at": "2026-12-27T07:11:16.768Z",
+      "checked_at": "2026-12-28T08:05:28.882Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2600,7 +2619,7 @@
       "consecutive_failures": 0
     },
     "sensenova": {
-      "checked_at": "2026-12-27T07:11:16.802Z",
+      "checked_at": "2026-12-28T08:05:28.956Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2613,20 +2632,20 @@
       "consecutive_failures": 0
     },
     "siliconflow": {
-      "checked_at": "2026-12-27T07:11:16.820Z",
+      "checked_at": "2026-12-28T08:05:29.083Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "8453800c1f59883c",
-        "changed": false,
+        "hash": "098ff5575d5d04d8",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "simplellm": {
-      "checked_at": "2026-12-27T07:11:17.029Z",
+      "checked_at": "2026-12-28T08:05:29.134Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2639,22 +2658,20 @@
       "consecutive_failures": 0
     },
     "supertoken": {
-      "checked_at": "2026-12-27T07:11:17.136Z",
+      "checked_at": "2026-12-28T08:05:29.250Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
         "hash": "50ef4021f32b9c2d",
-        "changed": true,
-        "missing": [
-          "kuota harian untuk seluruh pengguna"
-        ]
+        "changed": false,
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "synap402": {
-      "checked_at": "2026-12-27T07:11:17.250Z",
+      "checked_at": "2026-12-28T08:05:30.446Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2662,7 +2679,7 @@
       "consecutive_failures": 0
     },
     "tencent-tokenhub": {
-      "checked_at": "2026-12-27T07:11:17.871Z",
+      "checked_at": "2026-12-28T08:05:30.707Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2670,7 +2687,7 @@
       "consecutive_failures": 0
     },
     "together-ai": {
-      "checked_at": "2026-12-27T07:11:18.170Z",
+      "checked_at": "2026-12-28T08:05:31.213Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2683,35 +2700,33 @@
       "consecutive_failures": 0
     },
     "token-harbor": {
-      "checked_at": "2026-12-27T07:11:18.478Z",
+      "checked_at": "2026-12-28T08:05:31.217Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "6a1f69ce8b47a169",
-        "changed": false,
+        "hash": "5ff40c7b127955fc",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "uncensoredlabs": {
-      "checked_at": "2026-12-27T07:11:18.752Z",
+      "checked_at": "2026-12-28T08:05:31.272Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "7791ef8a47cf835b",
+        "hash": "0966081608209a0d",
         "changed": true,
-        "missing": [
-          "no daily cap"
-        ]
+        "missing": []
       },
       "consecutive_failures": 0
     },
     "upstage": {
-      "checked_at": "2026-12-27T07:11:19.251Z",
+      "checked_at": "2026-12-28T08:05:31.343Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2719,20 +2734,20 @@
       "consecutive_failures": 0
     },
     "vaaya": {
-      "checked_at": "2026-12-27T07:11:19.628Z",
+      "checked_at": "2026-12-28T08:05:31.518Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "993062e2e5add79c",
+        "hash": "dbf9f6c4da26c191",
         "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "vercel-ai-gateway": {
-      "checked_at": "2026-12-27T07:11:19.632Z",
+      "checked_at": "2026-12-28T08:05:31.572Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2745,7 +2760,7 @@
       "consecutive_failures": 0
     },
     "vlm-run": {
-      "checked_at": "2026-12-27T07:11:19.759Z",
+      "checked_at": "2026-12-28T08:05:31.758Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2753,7 +2768,7 @@
       "consecutive_failures": 0
     },
     "volcengine-ark": {
-      "checked_at": "2026-12-27T07:11:19.924Z",
+      "checked_at": "2026-12-28T08:05:31.885Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2761,7 +2776,7 @@
       "consecutive_failures": 0
     },
     "wallaby": {
-      "checked_at": "2026-12-27T07:11:20.045Z",
+      "checked_at": "2026-12-28T08:05:31.979Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2769,7 +2784,7 @@
       "consecutive_failures": 0
     },
     "xfyun-spark": {
-      "checked_at": "2026-12-27T07:11:20.155Z",
+      "checked_at": "2026-12-28T08:05:32.005Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2777,7 +2792,7 @@
       "consecutive_failures": 0
     },
     "zhipu-bigmodel": {
-      "checked_at": "2026-12-27T07:11:20.238Z",
+      "checked_at": "2026-12-28T08:05:32.140Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2785,7 +2800,7 @@
       "consecutive_failures": 0
     },
     "zro-moonmath": {
-      "checked_at": "2026-12-27T07:11:20.573Z",
+      "checked_at": "2026-12-28T08:05:32.603Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2798,7 +2813,7 @@
       "consecutive_failures": 0
     },
     "anythingllm": {
-      "checked_at": "2026-12-27T07:11:20.702Z",
+      "checked_at": "2026-12-28T08:05:32.680Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2806,7 +2821,7 @@
       "consecutive_failures": 0
     },
     "gpt4all": {
-      "checked_at": "2026-12-27T07:11:20.974Z",
+      "checked_at": "2026-12-28T08:05:32.782Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2814,7 +2829,7 @@
       "consecutive_failures": 0
     },
     "jan": {
-      "checked_at": "2026-12-27T07:11:20.991Z",
+      "checked_at": "2026-12-28T08:05:32.926Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2827,7 +2842,7 @@
       "consecutive_failures": 0
     },
     "koboldcpp": {
-      "checked_at": "2026-12-27T07:11:20.995Z",
+      "checked_at": "2026-12-28T08:05:32.983Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2835,7 +2850,7 @@
       "consecutive_failures": 0
     },
     "librechat": {
-      "checked_at": "2026-12-27T07:11:21.303Z",
+      "checked_at": "2026-12-28T08:05:33.277Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2843,7 +2858,7 @@
       "consecutive_failures": 0
     },
     "llama-cpp": {
-      "checked_at": "2026-12-27T07:11:21.323Z",
+      "checked_at": "2026-12-28T08:05:33.349Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2851,7 +2866,7 @@
       "consecutive_failures": 0
     },
     "llamafile": {
-      "checked_at": "2026-12-27T07:11:21.492Z",
+      "checked_at": "2026-12-28T08:05:33.371Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2864,7 +2879,7 @@
       "consecutive_failures": 0
     },
     "lm-studio": {
-      "checked_at": "2026-12-27T07:11:21.561Z",
+      "checked_at": "2026-12-28T08:05:33.418Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2872,7 +2887,7 @@
       "consecutive_failures": 0
     },
     "ollama": {
-      "checked_at": "2026-12-27T07:11:21.616Z",
+      "checked_at": "2026-12-28T08:05:33.670Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2880,7 +2895,7 @@
       "consecutive_failures": 0
     },
     "open-webui": {
-      "checked_at": "2026-12-27T07:11:21.729Z",
+      "checked_at": "2026-12-28T08:05:33.688Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2893,7 +2908,7 @@
       "consecutive_failures": 0
     },
     "vllm": {
-      "checked_at": "2026-12-27T07:11:21.814Z",
+      "checked_at": "2026-12-28T08:05:33.743Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2901,7 +2916,7 @@
       "consecutive_failures": 0
     },
     "adobe-express-video": {
-      "checked_at": "2026-12-27T07:11:21.855Z",
+      "checked_at": "2026-12-28T08:05:33.817Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2909,20 +2924,28 @@
       "consecutive_failures": 0
     },
     "clipreap": {
-      "checked_at": "2026-12-27T07:11:21.927Z",
+      "checked_at": "2026-12-28T08:05:33.824Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
         "hash": "61b4ebd6c9831944",
-        "changed": true,
+        "changed": false,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "dreamina-video": {
-      "checked_at": "2026-12-27T07:11:21.947Z",
+      "checked_at": "2026-12-28T08:05:33.859Z",
+      "url": {
+        "code": 200,
+        "kind": "ok"
+      },
+      "consecutive_failures": 0
+    },
+    "everpop": {
+      "checked_at": "2026-12-28T08:05:33.889Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2930,7 +2953,7 @@
       "consecutive_failures": 0
     },
     "google-flow": {
-      "checked_at": "2026-12-27T07:11:22.018Z",
+      "checked_at": "2026-12-28T08:05:33.968Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2938,7 +2961,7 @@
       "consecutive_failures": 0
     },
     "hailuo": {
-      "checked_at": "2026-12-27T07:11:22.048Z",
+      "checked_at": "2026-12-28T08:05:34.069Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2946,20 +2969,20 @@
       "consecutive_failures": 0
     },
     "headbop-maker": {
-      "checked_at": "2026-12-27T07:11:22.139Z",
+      "checked_at": "2026-12-28T08:05:34.085Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "543d9a387b6cfe0e",
-        "changed": false,
+        "hash": "021c68808bf7b0b7",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "kling": {
-      "checked_at": "2026-12-27T07:11:22.197Z",
+      "checked_at": "2026-12-28T08:05:34.164Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2967,7 +2990,7 @@
       "consecutive_failures": 0
     },
     "ltx-video": {
-      "checked_at": "2026-12-27T07:11:22.323Z",
+      "checked_at": "2026-12-28T08:05:34.273Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2975,7 +2998,7 @@
       "consecutive_failures": 0
     },
     "magic-hour": {
-      "checked_at": "2026-12-27T07:11:22.372Z",
+      "checked_at": "2026-12-28T08:05:34.365Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -2983,20 +3006,20 @@
       "consecutive_failures": 0
     },
     "marly-studio": {
-      "checked_at": "2026-12-27T07:11:22.424Z",
+      "checked_at": "2026-12-28T08:05:34.367Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "d133d31bc7d0ee83",
-        "changed": false,
+        "hash": "337429899bafd847",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "pika": {
-      "checked_at": "2026-12-27T07:11:22.563Z",
+      "checked_at": "2026-12-28T08:05:34.479Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -3004,7 +3027,7 @@
       "consecutive_failures": 0
     },
     "pixverse": {
-      "checked_at": "2026-12-27T07:11:22.612Z",
+      "checked_at": "2026-12-28T08:05:34.617Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -3012,7 +3035,7 @@
       "consecutive_failures": 0
     },
     "runway": {
-      "checked_at": "2026-12-27T07:11:22.690Z",
+      "checked_at": "2026-12-28T08:05:34.654Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -3020,20 +3043,20 @@
       "consecutive_failures": 0
     },
     "seeli": {
-      "checked_at": "2026-12-27T07:11:22.709Z",
+      "checked_at": "2026-12-28T08:05:34.716Z",
       "url": {
         "code": 200,
         "kind": "ok"
       },
       "watch": {
-        "hash": "a8e84f7e9f4cce22",
-        "changed": false,
+        "hash": "40589afd0d33a3b9",
+        "changed": true,
         "missing": []
       },
       "consecutive_failures": 0
     },
     "vidu": {
-      "checked_at": "2026-12-27T07:11:22.724Z",
+      "checked_at": "2026-12-28T08:05:34.727Z",
       "url": {
         "code": 200,
         "kind": "ok"
@@ -3041,7 +3064,7 @@
       "consecutive_failures": 0
     },
     "wan-video": {
-      "checked_at": "2026-12-27T07:11:22.770Z",
+      "checked_at": "2026-12-28T08:05:34.818Z",
       "url": {
         "code": 200,
         "kind": "ok"
