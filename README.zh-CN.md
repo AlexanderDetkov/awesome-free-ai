@@ -28,18 +28,18 @@ AWESOME FREE AI                           2026-12-28
  20  聊天应用                                  $0.00
  38  编程智能体与 IDE                          $0.00
  23  图像生成                                  $0.00
- 17  视频生成                                  $0.00
- 23  音频                                      $0.00
+ 18  视频生成                                  $0.00
+ 25  音频                                      $0.00
  15  向量与 RAG                                $0.00
   6  GPU 与笔记本                              $0.00
  16  赠金计划                                  $0.00
  11  本地运行模型                              $0.00
- 25  智能体与自动化                            $0.00
+ 26  智能体与自动化                            $0.00
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-306  项服务，均有来源
-287  已人工核验
+310  项服务，均有来源
+289  已人工核验
 合计                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-28
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 306 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 310 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -301,7 +301,7 @@ npm install -g 9routerx && 9routerx
 
 ## 视频生成
 
-每日或每月免费视频额度、一次性试用和开源模型。 17 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
+每日或每月免费视频额度、一次性试用和开源模型。 18 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -322,12 +322,13 @@ npm install -g 9routerx && 9routerx
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | 未说明 | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | 未说明 | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | 未公布 |  | 2026-12-16 |
+| [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | 无需注册 | 尚未 |
 
 <a id="audio"></a>
 
 ## 音频
 
-文本转语音、语音转文本、声音与音乐。 23 项服务，19 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/audio/).
+文本转语音、语音转文本、声音与音乐。 25 项服务，20 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -341,6 +342,7 @@ npm install -g 9routerx && 9routerx
 | [Fish Audio](https://awesome-free-ai.yanstd.dev/s/fish-audio/) | TTS and voice cloning with a free tier. | 8,000 credits/month (up to 7 minutes of generation) | 未说明 | 2026-12-16 |
 | [Gladia](https://awesome-free-ai.yanstd.dev/s/gladia/) | New accounts start with EUR 50 in free transcription credits. | EUR 50 one-time credits | 未说明 | 2026-12-18 |
 | [Google Flow Music](https://awesome-free-ai.yanstd.dev/s/google-flow-music/) | Free music generation with downloads and stems. | 未公布 | 未说明 | 2026-12-16 |
+| [HookReel](https://awesome-free-ai.yanstd.dev/s/hookreel/) | 100% 浏览器本地运行的 60fps 音频可视化、同步歌词视频、音视频转换与 Spotify Canvas 制作工具，支持免登录免费导出 720p，音频不上传服务器。 | Unlimited 720p exports with corner mark; no signup/card; 120 MB / 10 min per track; paid 1080p optional | 无需注册 | 2026-12-28 |
 | [MiniMax Audio](https://awesome-free-ai.yanstd.dev/s/minimax-audio/) | AI audio and music studio with a free monthly gift of 10k credits and three voice slots. | Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs | 未说明 | 2026-12-19 |
 | [NeuTTS](https://awesome-free-ai.yanstd.dev/s/neutts/) | On-device TTS with instant voice cloning, quantized for CPU. | 未公布 |  | 2026-12-16 |
 | [Orpheus TTS](https://awesome-free-ai.yanstd.dev/s/orpheus-tts/) | Open TTS with zero-shot voice cloning and emotion tags. | 未公布 |  | 2026-12-16 |
@@ -351,6 +353,7 @@ npm install -g 9routerx && 9routerx
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | 未说明 | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | 未公布 |  | 2026-12-16 |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | 无需银行卡 | 2026-12-26 |
+| [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | 未公布 |  | 尚未 |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | macOS 与 Windows 桌面端免费语音输入与每日 200 AI 积分（Free 套餐 $0 起步）。 | 200 AI credits/day | 未说明 | 尚未 |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | 未公布 |  | 尚未 |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | 未公布 |  | 尚未 |
@@ -443,7 +446,7 @@ npm install -g 9routerx && 9routerx
 
 ## 智能体与自动化
 
-用于构建智能体和 AI 工作流的开源工具。 25 项服务，23 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
+用于构建智能体和 AI 工作流的开源工具。 26 项服务，24 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
@@ -466,6 +469,7 @@ npm install -g 9routerx && 9routerx
 | [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/) | Free web search through Parallel's MCP server, with no account needed. |  | 2026-12-18 |
 | [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/) | Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. |  | 2026-12-20 |
 | [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/) | Search engine results API with a free plan of 250 searches per month. |  | 2026-12-19 |
+| [Sofia](https://awesome-free-ai.yanstd.dev/s/sofia/) | AI 社交媒体代理，可将照片生成文案、安排发帖，并发布到 Instagram、Facebook、X、TikTok 和 LinkedIn。 |  | 2026-12-28 |
 | [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/) | Free Researcher plan includes 1,000 API credits per month with no credit card. |  | 2026-12-18 |
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |

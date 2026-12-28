@@ -28,18 +28,18 @@ AWESOME FREE AI                           2026-12-28
  20  Chat-Apps                                 $0.00
  38  Coding-Agenten und IDEs                   $0.00
  23  Bildgenerierung                           $0.00
- 17  Videogenerierung                          $0.00
- 23  Audio                                     $0.00
+ 18  Videogenerierung                          $0.00
+ 25  Audio                                     $0.00
  15  Embeddings und RAG                        $0.00
   6  GPUs und Notebooks                        $0.00
  16  Credit-Programme                          $0.00
  11  Modelle lokal ausführen                   $0.00
- 25  Agenten und Automatisierung               $0.00
+ 26  Agenten und Automatisierung               $0.00
   7  KI-Apps hosten                            $0.00
  10  Gateways und Router                       $0.00
 ----------------------------------------------------
-306  Dienste, jeder mit Quelle
-287  von Menschen geprüft
+310  Dienste, jeder mit Quelle
+289  von Menschen geprüft
 GESAMT                                         $0.00
 ```
 
@@ -47,7 +47,7 @@ GESAMT                                         $0.00
 
 ## Auf der Website suchen
 
-Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 306 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
+Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 310 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Auf der Awesome-Free-AI-Website nach Video suchen und die Kategorie Coding-Agenten öffnen" width="100%"></a>
 
@@ -301,7 +301,7 @@ Erstelle und bearbeite Bilder kostenlos im Browser, per API oder auf eigener GPU
 
 ## Videogenerierung
 
-Tägliche oder monatliche kostenlose Videoguthaben, Einmal-Tests und offene Modelle. 17 Dienste. 17 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/video/).
+Tägliche oder monatliche kostenlose Videoguthaben, Einmal-Tests und offene Modelle. 18 Dienste. 17 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Dienst | Was kostenlos ist | Limits | Voraussetzungen | Geprüft |
 | --- | --- | --- | --- | --- |
@@ -322,12 +322,13 @@ Tägliche oder monatliche kostenlose Videoguthaben, Einmal-Tests und offene Mode
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | nicht angegeben | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | nicht angegeben | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | nicht veröffentlicht |  | 2026-12-16 |
+| [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | keine Anmeldung | noch nicht |
 
 <a id="audio"></a>
 
 ## Audio
 
-Text-to-Speech, Speech-to-Text, Stimme und Musik. 23 Dienste. 19 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-Speech, Speech-to-Text, Stimme und Musik. 25 Dienste. 20 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Dienst | Was kostenlos ist | Limits | Voraussetzungen | Geprüft |
 | --- | --- | --- | --- | --- |
@@ -341,6 +342,7 @@ Text-to-Speech, Speech-to-Text, Stimme und Musik. 23 Dienste. 19 von Menschen ge
 | [Fish Audio](https://awesome-free-ai.yanstd.dev/s/fish-audio/) | TTS and voice cloning with a free tier. | 8,000 credits/month (up to 7 minutes of generation) | nicht angegeben | 2026-12-16 |
 | [Gladia](https://awesome-free-ai.yanstd.dev/s/gladia/) | New accounts start with EUR 50 in free transcription credits. | EUR 50 one-time credits | nicht angegeben | 2026-12-18 |
 | [Google Flow Music](https://awesome-free-ai.yanstd.dev/s/google-flow-music/) | Free music generation with downloads and stems. | nicht veröffentlicht | nicht angegeben | 2026-12-16 |
+| [HookReel](https://awesome-free-ai.yanstd.dev/s/hookreel/) | 100% browser-local 60fps audio visualizer, synced lyric video maker, audio-to-video converter, and Spotify Canvas studio with free 720p exports. | Unlimited 720p exports with corner mark; no signup/card; 120 MB / 10 min per track; paid 1080p optional | keine Anmeldung | 2026-12-28 |
 | [MiniMax Audio](https://awesome-free-ai.yanstd.dev/s/minimax-audio/) | AI audio and music studio with a free monthly gift of 10k credits and three voice slots. | Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs | nicht angegeben | 2026-12-19 |
 | [NeuTTS](https://awesome-free-ai.yanstd.dev/s/neutts/) | On-device TTS with instant voice cloning, quantized for CPU. | nicht veröffentlicht |  | 2026-12-16 |
 | [Orpheus TTS](https://awesome-free-ai.yanstd.dev/s/orpheus-tts/) | Open TTS with zero-shot voice cloning and emotion tags. | nicht veröffentlicht |  | 2026-12-16 |
@@ -351,6 +353,7 @@ Text-to-Speech, Speech-to-Text, Stimme und Musik. 23 Dienste. 19 von Menschen ge
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | nicht angegeben | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | nicht veröffentlicht |  | 2026-12-16 |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | keine Karte | 2026-12-26 |
+| [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | nicht veröffentlicht |  | noch nicht |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | nicht angegeben | noch nicht |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | nicht veröffentlicht |  | noch nicht |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | nicht veröffentlicht |  | noch nicht |
@@ -443,7 +446,7 @@ Kostenlose Tools, um offene Modelle auf dem eigenen Rechner auszuführen. 11 Die
 
 ## Agenten und Automatisierung
 
-Open-Source-Baukästen für Agenten und KI-Workflows. 25 Dienste. 23 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/agents/).
+Open-Source-Baukästen für Agenten und KI-Workflows. 26 Dienste. 24 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Dienst | Was kostenlos ist | Lizenz | Geprüft |
 | --- | --- | --- | --- |
@@ -466,6 +469,7 @@ Open-Source-Baukästen für Agenten und KI-Workflows. 25 Dienste. 23 von Mensche
 | [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/) | Free web search through Parallel's MCP server, with no account needed. |  | 2026-12-18 |
 | [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/) | Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. |  | 2026-12-20 |
 | [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/) | Search engine results API with a free plan of 250 searches per month. |  | 2026-12-19 |
+| [Sofia](https://awesome-free-ai.yanstd.dev/s/sofia/) | AI social-media agent that turns photos into captions, schedules posts, and publishes to Instagram, Facebook, X, TikTok and LinkedIn. |  | 2026-12-28 |
 | [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/) | Free Researcher plan includes 1,000 API credits per month with no credit card. |  | 2026-12-18 |
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |

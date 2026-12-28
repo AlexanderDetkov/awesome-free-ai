@@ -28,18 +28,18 @@ AWESOME FREE AI                           2026-12-28
  20  चैट ऐप                                     $0.00
  38  कोडिंग एजेंट और IDE                          $0.00
  23  इमेज जनरेशन                                 $0.00
- 17  वीडियो जनरेशन                              $0.00
- 23  ऑडियो                                     $0.00
+ 18  वीडियो जनरेशन                              $0.00
+ 25  ऑडियो                                     $0.00
  15  एम्बेडिंग और RAG                             $0.00
   6  GPU और नोटबुक                              $0.00
  16  क्रेडिट कार्यक्रम                             $0.00
  11  मॉडल लोकल चलाएँ                            $0.00
- 25  एजेंट और ऑटोमेशन                             $0.00
+ 26  एजेंट और ऑटोमेशन                             $0.00
   7  AI ऐप होस्ट करें                             $0.00
  10  गेटवे और राउटर                              $0.00
 ----------------------------------------------------
-306  सेवाएँ, हर एक स्रोत के साथ
-287  इंसान द्वारा सत्यापित
+310  सेवाएँ, हर एक स्रोत के साथ
+289  इंसान द्वारा सत्यापित
 कुल                                             $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-28
 
 ## वेबसाइट पर खोजें
 
-[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 306 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
+[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 310 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI वेबसाइट पर video खोजना, फिर कोडिंग एजेंट श्रेणी खोलना" width="100%"></a>
 
@@ -301,7 +301,7 @@ npm install -g 9routerx && 9routerx
 
 ## वीडियो जनरेशन
 
-रोज़ या हर महीने मुफ़्त वीडियो क्रेडिट, एक बार का ट्रायल और ओपन मॉडल. 17 सेवाएँ. 17 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/video/).
+रोज़ या हर महीने मुफ़्त वीडियो क्रेडिट, एक बार का ट्रायल और ओपन मॉडल. 18 सेवाएँ. 17 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | सेवा | क्या मुफ़्त है | सीमाएँ | ज़रूरतें | जाँचा |
 | --- | --- | --- | --- | --- |
@@ -322,12 +322,13 @@ npm install -g 9routerx && 9routerx
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | नहीं बताया | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | नहीं बताया | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | प्रकाशित नहीं |  | 2026-12-16 |
+| [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | साइनअप नहीं | अभी नहीं |
 
 <a id="audio"></a>
 
 ## ऑडियो
 
-टेक्स्ट-टू-स्पीच, स्पीच-टू-टेक्स्ट, आवाज़ और संगीत. 23 सेवाएँ. 19 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/audio/).
+टेक्स्ट-टू-स्पीच, स्पीच-टू-टेक्स्ट, आवाज़ और संगीत. 25 सेवाएँ. 20 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | सेवा | क्या मुफ़्त है | सीमाएँ | ज़रूरतें | जाँचा |
 | --- | --- | --- | --- | --- |
@@ -341,6 +342,7 @@ npm install -g 9routerx && 9routerx
 | [Fish Audio](https://awesome-free-ai.yanstd.dev/s/fish-audio/) | TTS and voice cloning with a free tier. | 8,000 credits/month (up to 7 minutes of generation) | नहीं बताया | 2026-12-16 |
 | [Gladia](https://awesome-free-ai.yanstd.dev/s/gladia/) | New accounts start with EUR 50 in free transcription credits. | EUR 50 one-time credits | नहीं बताया | 2026-12-18 |
 | [Google Flow Music](https://awesome-free-ai.yanstd.dev/s/google-flow-music/) | Free music generation with downloads and stems. | प्रकाशित नहीं | नहीं बताया | 2026-12-16 |
+| [HookReel](https://awesome-free-ai.yanstd.dev/s/hookreel/) | 100% browser-local 60fps audio visualizer, synced lyric video maker, audio-to-video converter, and Spotify Canvas studio with free 720p exports. | Unlimited 720p exports with corner mark; no signup/card; 120 MB / 10 min per track; paid 1080p optional | साइनअप नहीं | 2026-12-28 |
 | [MiniMax Audio](https://awesome-free-ai.yanstd.dev/s/minimax-audio/) | AI audio and music studio with a free monthly gift of 10k credits and three voice slots. | Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs | नहीं बताया | 2026-12-19 |
 | [NeuTTS](https://awesome-free-ai.yanstd.dev/s/neutts/) | On-device TTS with instant voice cloning, quantized for CPU. | प्रकाशित नहीं |  | 2026-12-16 |
 | [Orpheus TTS](https://awesome-free-ai.yanstd.dev/s/orpheus-tts/) | Open TTS with zero-shot voice cloning and emotion tags. | प्रकाशित नहीं |  | 2026-12-16 |
@@ -351,6 +353,7 @@ npm install -g 9routerx && 9routerx
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | नहीं बताया | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | प्रकाशित नहीं |  | 2026-12-16 |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | कार्ड नहीं | 2026-12-26 |
+| [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | प्रकाशित नहीं |  | अभी नहीं |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | नहीं बताया | अभी नहीं |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | प्रकाशित नहीं |  | अभी नहीं |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | प्रकाशित नहीं |  | अभी नहीं |
@@ -443,7 +446,7 @@ npm install -g 9routerx && 9routerx
 
 ## एजेंट और ऑटोमेशन
 
-एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 25 सेवाएँ. 23 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
+एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 26 सेवाएँ. 24 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | सेवा | क्या मुफ़्त है | लाइसेंस | जाँचा |
 | --- | --- | --- | --- |
@@ -466,6 +469,7 @@ npm install -g 9routerx && 9routerx
 | [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/) | Free web search through Parallel's MCP server, with no account needed. |  | 2026-12-18 |
 | [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/) | Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. |  | 2026-12-20 |
 | [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/) | Search engine results API with a free plan of 250 searches per month. |  | 2026-12-19 |
+| [Sofia](https://awesome-free-ai.yanstd.dev/s/sofia/) | AI social-media agent that turns photos into captions, schedules posts, and publishes to Instagram, Facebook, X, TikTok and LinkedIn. |  | 2026-12-28 |
 | [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/) | Free Researcher plan includes 1,000 API credits per month with no credit card. |  | 2026-12-18 |
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |

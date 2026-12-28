@@ -28,18 +28,18 @@ AWESOME FREE AI                           2026-12-28
  20  Aplikasi chat                             $0.00
  38  Agent coding dan IDE                      $0.00
  23  Pembuatan gambar                          $0.00
- 17  Pembuatan video                           $0.00
- 23  Audio                                     $0.00
+ 18  Pembuatan video                           $0.00
+ 25  Audio                                     $0.00
  15  Embeddings dan RAG                        $0.00
   6  GPU dan notebook                          $0.00
  16  Program kredit                            $0.00
  11  Jalankan model lokal                      $0.00
- 25  Agent dan otomasi                         $0.00
+ 26  Agent dan otomasi                         $0.00
   7  Hosting aplikasi AI                       $0.00
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
-306  layanan, semuanya bersumber
-287  diverifikasi manusia
+310  layanan, semuanya bersumber
+289  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 306 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 310 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -301,7 +301,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 23 layanan. 2
 
 ## Pembuatan video
 
-Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 17 layanan. 17 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/video/).
+Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 18 layanan. 17 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -322,12 +322,13 @@ Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | belum diketahui | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | belum diketahui | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | tidak dipublikasikan |  | 2026-12-16 |
+| [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | tanpa daftar | belum |
 
 <a id="audio"></a>
 
 ## Audio
 
-Text-to-speech, speech-to-text, suara, dan musik. 23 layanan. 19 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-speech, speech-to-text, suara, dan musik. 25 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -341,6 +342,7 @@ Text-to-speech, speech-to-text, suara, dan musik. 23 layanan. 19 diverifikasi ma
 | [Fish Audio](https://awesome-free-ai.yanstd.dev/s/fish-audio/) | TTS and voice cloning with a free tier. | 8,000 credits/month (up to 7 minutes of generation) | belum diketahui | 2026-12-16 |
 | [Gladia](https://awesome-free-ai.yanstd.dev/s/gladia/) | Akun baru dapat kredit transkripsi gratis 50 euro. | EUR 50 one-time credits | belum diketahui | 2026-12-18 |
 | [Google Flow Music](https://awesome-free-ai.yanstd.dev/s/google-flow-music/) | Free music generation with downloads and stems. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
+| [HookReel](https://awesome-free-ai.yanstd.dev/s/hookreel/) | 100% browser-local 60fps audio visualizer, synced lyric video maker, audio-to-video converter, and Spotify Canvas studio with free 720p exports. | Unlimited 720p exports with corner mark; no signup/card; 120 MB / 10 min per track; paid 1080p optional | tanpa daftar | 2026-12-28 |
 | [MiniMax Audio](https://awesome-free-ai.yanstd.dev/s/minimax-audio/) | AI audio and music studio with a free monthly gift of 10k credits and three voice slots. | Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs | belum diketahui | 2026-12-19 |
 | [NeuTTS](https://awesome-free-ai.yanstd.dev/s/neutts/) | On-device TTS with instant voice cloning, quantized for CPU. | tidak dipublikasikan |  | 2026-12-16 |
 | [Orpheus TTS](https://awesome-free-ai.yanstd.dev/s/orpheus-tts/) | Open TTS with zero-shot voice cloning and emotion tags. | tidak dipublikasikan |  | 2026-12-16 |
@@ -351,6 +353,7 @@ Text-to-speech, speech-to-text, suara, dan musik. 23 layanan. 19 diverifikasi ma
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | belum diketahui | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | tidak dipublikasikan |  | 2026-12-16 |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | tanpa kartu | 2026-12-26 |
+| [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | tidak dipublikasikan |  | belum |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Dikte suara desktop gratis dan 200 kredit AI harian di macOS dan Windows pada paket Free. | 200 AI credits/day | belum diketahui | belum |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | tidak dipublikasikan |  | belum |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | tidak dipublikasikan |  | belum |
@@ -443,7 +446,7 @@ Tool gratis untuk menjalankan model terbuka di mesin sendiri. 11 layanan. 11 div
 
 ## Agent dan otomasi
 
-Builder open-source untuk agent dan alur kerja AI. 25 layanan. 23 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
+Builder open-source untuk agent dan alur kerja AI. 26 layanan. 24 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -466,6 +469,7 @@ Builder open-source untuk agent dan alur kerja AI. 25 layanan. 23 diverifikasi m
 | [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/) | Pencarian web gratis lewat server MCP Parallel, tanpa akun. |  | 2026-12-18 |
 | [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/) | Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. |  | 2026-12-20 |
 | [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/) | Search engine results API with a free plan of 250 searches per month. |  | 2026-12-19 |
+| [Sofia](https://awesome-free-ai.yanstd.dev/s/sofia/) | AI social-media agent that turns photos into captions, schedules posts, and publishes to Instagram, Facebook, X, TikTok and LinkedIn. |  | 2026-12-28 |
 | [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/) | Paket Researcher gratis: 1.000 kredit API/bulan tanpa kartu kredit. |  | 2026-12-18 |
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |

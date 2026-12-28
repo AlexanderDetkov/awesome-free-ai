@@ -28,18 +28,18 @@ AWESOME FREE AI                           2026-12-28
  20  채팅 앱                                   $0.00
  38  코딩 에이전트와 IDE                       $0.00
  23  이미지 생성                               $0.00
- 17  비디오 생성                               $0.00
- 23  오디오                                    $0.00
+ 18  비디오 생성                               $0.00
+ 25  오디오                                    $0.00
  15  임베딩과 RAG                              $0.00
   6  GPU와 노트북                              $0.00
  16  크레딧 프로그램                           $0.00
  11  로컬에서 모델 실행                        $0.00
- 25  에이전트와 자동화                         $0.00
+ 26  에이전트와 자동화                         $0.00
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-306  개 서비스, 모두 출처 있음
-287  사람이 확인함
+310  개 서비스, 모두 출처 있음
+289  사람이 확인함
 합계                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-28
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 306개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 310개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -301,7 +301,7 @@ npm install -g 9routerx && 9routerx
 
 ## 비디오 생성
 
-매일 또는 매월 무료 비디오 크레딧, 일회성 체험, 오픈 모델. 17개 서비스. 17개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/video/).
+매일 또는 매월 무료 비디오 크레딧, 일회성 체험, 오픈 모델. 18개 서비스. 17개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
@@ -322,12 +322,13 @@ npm install -g 9routerx && 9routerx
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | 미기재 | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | 미기재 | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | 미공개 |  | 2026-12-16 |
+| [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | 가입 불필요 | 아직 |
 
 <a id="audio"></a>
 
 ## 오디오
 
-텍스트 음성 변환, 음성 인식, 음성, 음악. 23개 서비스. 19개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/audio/).
+텍스트 음성 변환, 음성 인식, 음성, 음악. 25개 서비스. 20개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
@@ -341,6 +342,7 @@ npm install -g 9routerx && 9routerx
 | [Fish Audio](https://awesome-free-ai.yanstd.dev/s/fish-audio/) | TTS and voice cloning with a free tier. | 8,000 credits/month (up to 7 minutes of generation) | 미기재 | 2026-12-16 |
 | [Gladia](https://awesome-free-ai.yanstd.dev/s/gladia/) | New accounts start with EUR 50 in free transcription credits. | EUR 50 one-time credits | 미기재 | 2026-12-18 |
 | [Google Flow Music](https://awesome-free-ai.yanstd.dev/s/google-flow-music/) | Free music generation with downloads and stems. | 미공개 | 미기재 | 2026-12-16 |
+| [HookReel](https://awesome-free-ai.yanstd.dev/s/hookreel/) | 100% browser-local 60fps audio visualizer, synced lyric video maker, audio-to-video converter, and Spotify Canvas studio with free 720p exports. | Unlimited 720p exports with corner mark; no signup/card; 120 MB / 10 min per track; paid 1080p optional | 가입 불필요 | 2026-12-28 |
 | [MiniMax Audio](https://awesome-free-ai.yanstd.dev/s/minimax-audio/) | AI audio and music studio with a free monthly gift of 10k credits and three voice slots. | Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs | 미기재 | 2026-12-19 |
 | [NeuTTS](https://awesome-free-ai.yanstd.dev/s/neutts/) | On-device TTS with instant voice cloning, quantized for CPU. | 미공개 |  | 2026-12-16 |
 | [Orpheus TTS](https://awesome-free-ai.yanstd.dev/s/orpheus-tts/) | Open TTS with zero-shot voice cloning and emotion tags. | 미공개 |  | 2026-12-16 |
@@ -351,6 +353,7 @@ npm install -g 9routerx && 9routerx
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | 미기재 | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | 미공개 |  | 2026-12-16 |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | 카드 불필요 | 2026-12-26 |
+| [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | 미공개 |  | 아직 |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | 미기재 | 아직 |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | 미공개 |  | 아직 |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | 미공개 |  | 아직 |
@@ -443,7 +446,7 @@ npm install -g 9routerx && 9routerx
 
 ## 에이전트와 자동화
 
-에이전트와 AI 워크플로를 만드는 오픈소스 빌더. 25개 서비스. 23개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/agents/).
+에이전트와 AI 워크플로를 만드는 오픈소스 빌더. 26개 서비스. 24개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 서비스 | 무료 내용 | 라이선스 | 확인 |
 | --- | --- | --- | --- |
@@ -466,6 +469,7 @@ npm install -g 9routerx && 9routerx
 | [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/) | Free web search through Parallel's MCP server, with no account needed. |  | 2026-12-18 |
 | [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/) | Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. |  | 2026-12-20 |
 | [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/) | Search engine results API with a free plan of 250 searches per month. |  | 2026-12-19 |
+| [Sofia](https://awesome-free-ai.yanstd.dev/s/sofia/) | AI social-media agent that turns photos into captions, schedules posts, and publishes to Instagram, Facebook, X, TikTok and LinkedIn. |  | 2026-12-28 |
 | [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/) | Free Researcher plan includes 1,000 API credits per month with no credit card. |  | 2026-12-18 |
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |

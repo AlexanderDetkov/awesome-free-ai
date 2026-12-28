@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 306 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-28.
+> Curated, machine-readable list of free AI services: 310 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-28.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -213,6 +213,7 @@
 - [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/): AI video studio with free script and storyboard planning plus sign-up credits for rendering. Limits: 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits. Verified 2026-12-26.
 - [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/): Free plan plus credit-based AI video generation. Limits: Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec. Verified 2026-12-16.
 - [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/): Open-weight video model; free to self-host on a capable GPU. Verified 2026-12-16.
+- [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/): Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. Limits: SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free. Not verified yet.
 
 ## Free AI voice, speech and music tools
 
@@ -226,6 +227,7 @@
 - [Fish Audio](https://awesome-free-ai.yanstd.dev/s/fish-audio/): TTS and voice cloning with a free tier. Limits: 8,000 credits/month (up to 7 minutes of generation). Verified 2026-12-16.
 - [Gladia](https://awesome-free-ai.yanstd.dev/s/gladia/): New accounts start with EUR 50 in free transcription credits. Limits: EUR 50 one-time credits. Verified 2026-12-18.
 - [Google Flow Music](https://awesome-free-ai.yanstd.dev/s/google-flow-music/): Free music generation with downloads and stems. Verified 2026-12-16.
+- [HookReel](https://awesome-free-ai.yanstd.dev/s/hookreel/): 100% browser-local 60fps audio visualizer, synced lyric video maker, audio-to-video converter, and Spotify Canvas studio with free 720p exports. Limits: Unlimited 720p exports with corner mark; no signup/card; 120 MB / 10 min per track; paid 1080p optional. Verified 2026-12-28.
 - [MiniMax Audio](https://awesome-free-ai.yanstd.dev/s/minimax-audio/): AI audio and music studio with a free monthly gift of 10k credits and three voice slots. Limits: Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs. Verified 2026-12-19.
 - [NeuTTS](https://awesome-free-ai.yanstd.dev/s/neutts/): On-device TTS with instant voice cloning, quantized for CPU. Verified 2026-12-16.
 - [Orpheus TTS](https://awesome-free-ai.yanstd.dev/s/orpheus-tts/): Open TTS with zero-shot voice cloning and emotion tags. Verified 2026-12-16.
@@ -236,6 +238,7 @@
 - [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/): Free online text-to-speech tool with a weekly character allowance. Limits: 20,000 characters per week; some voices are unlimited. Verified 2026-12-16.
 - [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/): Open-source speech recognition model to run locally. Verified 2026-12-16.
 - [60db](https://awesome-free-ai.yanstd.dev/s/60db/): Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. Limits: 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups. Base URL: https://api.60db.ai/v1. Not verified yet.
+- [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/): Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. Not verified yet.
 - [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/): Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). Limits: 200 AI credits/day. Not verified yet.
 - [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/): Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. Not verified yet.
 - [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/): Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. Not verified yet.
@@ -321,6 +324,7 @@
 - [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/): Free web search through Parallel's MCP server, with no account needed. Limits: Not published; free MCP web search without an account. Verified 2026-12-18.
 - [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/): Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. Limits: Free plan has no cloud storage or sync. Verified 2026-12-20.
 - [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/): Search engine results API with a free plan of 250 searches per month. Limits: Free: 250 searches/month, 50 searches/hour throughput. Verified 2026-12-19.
+- [Sofia](https://awesome-free-ai.yanstd.dev/s/sofia/): AI social-media agent that turns photos into captions, schedules posts, and publishes to Instagram, Facebook, X, TikTok and LinkedIn. Limits: 4 posts per network/month; no time limit; all networks; no card; WhatsApp, API, Zapier, n8n, ChatGPT and Claude. Verified 2026-12-28.
 - [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/): Free Researcher plan includes 1,000 API credits per month with no credit card. Limits: 1,000 API credits/month; no card. Verified 2026-12-18.
 - [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/): Web scraping API with 2,000 free API credits each month and proxy handling. Limits: Free: 2,000 API credits/month, max 2 concurrent requests. Verified 2026-12-19.
 - [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/): Workflow automation platform with a $0 self-hosted plan and no execution cap. Limits: Self-host $0/mo, unlimited executions; 100 free app guests per 30 days; Enterprise from $120/mo. Verified 2026-12-19.
