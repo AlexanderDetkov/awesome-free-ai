@@ -28,7 +28,7 @@ AWESOME FREE AI                           2026-12-29
  21  Apps de chat                              $0.00
  38  Agentes de código e IDEs                  $0.00
  23  Geração de imagens                        $0.00
- 20  Geração de vídeo                          $0.00
+ 21  Geração de vídeo                          $0.00
  25  Áudio                                     $0.00
  15  Embeddings e RAG                          $0.00
   6  GPUs e notebooks                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-29
   7  Hospedar apps de IA                       $0.00
  10  Gateways e roteadores                     $0.00
 ----------------------------------------------------
-313  serviços, cada um com uma fonte
+314  serviços, cada um com uma fonte
 287  verificados por uma pessoa
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Pesquise no site
 
-O [site](https://awesome-free-ai.yanstd.dev/) tem todos os 313 serviços em uma página. Pesquise por nome, modelo ou tarefa, e filtre por sem cartão de crédito, sem cadastro, compatível com OpenAI ou embutido no 9RouterX. Cada serviço tem sua própria página com os limites, a pegadinha e a fonte.
+O [site](https://awesome-free-ai.yanstd.dev/) tem todos os 314 serviços em uma página. Pesquise por nome, modelo ou tarefa, e filtre por sem cartão de crédito, sem cadastro, compatível com OpenAI ou embutido no 9RouterX. Cada serviço tem sua própria página com os limites, a pegadinha e a fonte.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Pesquisando vídeo no site Awesome Free AI e abrindo a categoria de agentes de programação" width="100%"></a>
 
@@ -301,7 +301,7 @@ Crie e edite imagens grátis, no navegador, por API ou na sua própria GPU. 23 s
 
 ## Geração de vídeo
 
-Créditos de vídeo grátis diários ou mensais, testes únicos e modelos abertos. 20 serviços. 17 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/video/).
+Créditos de vídeo grátis diários ou mensais, testes únicos e modelos abertos. 21 serviços. 17 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Serviço | O que é grátis | Limites | Requisitos | Verificado |
 | --- | --- | --- | --- | --- |
@@ -325,6 +325,7 @@ Créditos de vídeo grátis diários ou mensais, testes únicos e modelos aberto
 | [Grok Video Generator](https://awesome-free-ai.yanstd.dev/s/grokvideo/) | 1 free daily 1K preview frame (still image) with no sign-up; video generation uses paid credits. | 1 free daily 1K preview frame (still image, no sign-up); 480p and 720p HD video uses paid credits; packs from $9.90 (180 cr) | sem cadastro | ainda não |
 | [NENE Video](https://awesome-free-ai.yanstd.dev/s/nene-video/) | Browser-based 60fps AI motion graphics studio with unlimited 0-credit templates and Quick Edit, plus a keyless remote MCP server. | 1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; MCP preview image 3/hr per IP; packs from $9.90 | sem cadastro | ainda não |
 | [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | sem cadastro | ainda não |
+| [VidTidy](https://awesome-free-ai.yanstd.dev/s/vidtidy/) | AI video and photo cleanup tools with 50 free credits on signup. | 50 free signup credits (1 credit ≈ ¥0.01; subtitle removal 60 credits/min, min 30); 1 free cloud AI-detection recheck per day | sem cartão | ainda não |
 
 <a id="audio"></a>
 
