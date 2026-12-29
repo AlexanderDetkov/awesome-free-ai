@@ -25,10 +25,10 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 AWESOME FREE AI                           2026-12-29
 ----------------------------------------------------
  94  LLM APIs                                  $0.00
- 20  Chat apps                                 $0.00
+ 21  Chat apps                                 $0.00
  38  Coding agents and IDEs                    $0.00
  23  Image generation                          $0.00
- 18  Video generation                          $0.00
+ 20  Video generation                          $0.00
  25  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
   6  GPUs and notebooks                        $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-29
   7  Host AI apps                              $0.00
  10  Gateways and routers                      $0.00
 ----------------------------------------------------
-310  services, each with a source
+313  services, each with a source
 287  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 310 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 313 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -192,7 +192,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 
 ## Chat apps
 
-Free AI assistants you use in the browser or on your phone. 20 services. 18 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/chat/).
+Free AI assistants you use in the browser or on your phone. 21 services. 18 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -214,6 +214,7 @@ Free AI assistants you use in the browser or on your phone. 20 services. 18 veri
 | [Poe](https://awesome-free-ai.yanstd.dev/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | not stated | 2026-12-16 |
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | Free Qwen assistant with chat, search, image and video generation. | not published | not stated | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | no signup | 2026-12-16 |
+| [AI Boyfriend Call](https://awesome-free-ai.yanstd.dev/s/aiboyfriendcall/) | Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up. | Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90. | no signup | not yet |
 | [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC | no card | not yet |
 | [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. | Your limit refreshes every 5 hours until you reach your weekly limit. | not stated | down |
 
@@ -300,7 +301,7 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 
 ## Video generation
 
-Daily or monthly free video credits, one-time trials, and open models. 18 services. 17 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/video/).
+Daily or monthly free video credits, one-time trials, and open models. 20 services. 17 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -321,6 +322,8 @@ Daily or monthly free video credits, one-time trials, and open models. 18 servic
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | not stated | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | not stated | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | not published |  | 2026-12-16 |
+| [Grok Video Generator](https://awesome-free-ai.yanstd.dev/s/grokvideo/) | 1 free daily 1K preview frame (still image) with no sign-up; video generation uses paid credits. | 1 free daily 1K preview frame (still image, no sign-up); 480p and 720p HD video uses paid credits; packs from $9.90 (180 cr) | no signup | not yet |
+| [NENE Video](https://awesome-free-ai.yanstd.dev/s/nene-video/) | Browser-based 60fps AI motion graphics studio with unlimited 0-credit templates and Quick Edit, plus a keyless remote MCP server. | 1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; MCP preview image 3/hr per IP; packs from $9.90 | no signup | not yet |
 | [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | no signup | not yet |
 
 <a id="audio"></a>

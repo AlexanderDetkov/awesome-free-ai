@@ -25,10 +25,10 @@
 AWESOME FREE AI                           2026-12-29
 ----------------------------------------------------
  94  大模型 API                                $0.00
- 20  聊天应用                                  $0.00
+ 21  聊天应用                                  $0.00
  38  编程智能体与 IDE                          $0.00
  23  图像生成                                  $0.00
- 18  视频生成                                  $0.00
+ 20  视频生成                                  $0.00
  25  音频                                      $0.00
  15  向量与 RAG                                $0.00
   6  GPU 与笔记本                              $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-29
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-310  项服务，均有来源
+313  项服务，均有来源
 287  已人工核验
 合计                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-29
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 310 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 313 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -192,7 +192,7 @@ npm install -g 9routerx && 9routerx
 
 ## 聊天应用
 
-可在浏览器或手机上免费使用的 AI 助手。 20 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
+可在浏览器或手机上免费使用的 AI 助手。 21 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -214,6 +214,7 @@ npm install -g 9routerx && 9routerx
 | [Poe](https://awesome-free-ai.yanstd.dev/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | 未说明 | 2026-12-16 |
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | 免费 Qwen 助手，支持对话、搜索、图像和视频生成。 | 未公布 | 未说明 | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | 无需注册 | 2026-12-16 |
+| [AI Boyfriend Call](https://awesome-free-ai.yanstd.dev/s/aiboyfriendcall/) | Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up. | Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90. | 无需注册 | 尚未 |
 | [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC | 无需银行卡 | 尚未 |
 | [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | 免费 Gemini 助手，可使用 Gemini、部分功能及 15 GB 云存储。 | Your limit refreshes every 5 hours until you reach your weekly limit. | 未说明 | 不可用 |
 
@@ -300,7 +301,7 @@ npm install -g 9routerx && 9routerx
 
 ## 视频生成
 
-每日或每月免费视频额度、一次性试用和开源模型。 18 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
+每日或每月免费视频额度、一次性试用和开源模型。 20 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -321,6 +322,8 @@ npm install -g 9routerx && 9routerx
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | 未说明 | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | 未说明 | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | 未公布 |  | 2026-12-16 |
+| [Grok Video Generator](https://awesome-free-ai.yanstd.dev/s/grokvideo/) | 1 free daily 1K preview frame (still image) with no sign-up; video generation uses paid credits. | 1 free daily 1K preview frame (still image, no sign-up); 480p and 720p HD video uses paid credits; packs from $9.90 (180 cr) | 无需注册 | 尚未 |
+| [NENE Video](https://awesome-free-ai.yanstd.dev/s/nene-video/) | Browser-based 60fps AI motion graphics studio with unlimited 0-credit templates and Quick Edit, plus a keyless remote MCP server. | 1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; MCP preview image 3/hr per IP; packs from $9.90 | 无需注册 | 尚未 |
 | [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | 无需注册 | 尚未 |
 
 <a id="audio"></a>

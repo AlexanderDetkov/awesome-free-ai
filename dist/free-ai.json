@@ -6,14 +6,14 @@
   "updated": "2026-12-29",
   "bot_checked_at": "2026-12-29T08:19:37.379Z",
   "counts": {
-    "total": 310,
+    "total": 313,
     "verified": 287,
     "by_category": {
       "llm-api": 94,
-      "chat": 20,
+      "chat": 21,
       "coding": 38,
       "image": 23,
-      "video": 18,
+      "video": 20,
       "audio": 25,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
@@ -5631,6 +5631,53 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/z-ai-chat/"
     },
     {
+      "id": "aiboyfriendcall",
+      "name": "AI Boyfriend Call",
+      "category": "chat",
+      "url": "https://aiboyfriendcall.com",
+      "summary": "Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up.",
+      "free_type": "permanent",
+      "limits": "Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90.",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-29",
+      "notes": "100% SFW fictional AI roleplay studio (18+). No subscription; optional non-expiring passes from $9.90 (30 cr). Submitted by the AI Boyfriend Call team; this listing is editorial and unaffiliated.",
+      "evidence": [
+        {
+          "url": "https://aiboyfriendcall.com/llms.txt",
+          "quote": "Voicemail previews, 3 daily warm-up text turns, 1 daily 30s live bidirectional voice call",
+          "note": "Official free trial summary in llms.txt.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://aiboyfriendcall.com/",
+          "quote": "Preview portrait & 14s voicemail",
+          "note": "Free Daily Trial allowance table on the homepage.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://aiboyfriendcall.com/privacy",
+          "quote": "We never sell personal data or run third-party behavioral ad trackers.",
+          "note": "Privacy Policy; live voice audio is also described as processed ephemerally and not used for biometric voiceprint training.",
+          "checked": "2026-12-29"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/aiboyfriendcall/"
+    },
+    {
       "id": "seb-ai",
       "name": "Seb AI",
       "category": "chat",
@@ -8929,6 +8976,120 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-29T08:19:26.485Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/wan-video/"
+    },
+    {
+      "id": "grokvideo",
+      "name": "Grok Video Generator",
+      "category": "video",
+      "url": "https://grokvideo.app",
+      "summary": "1 free daily 1K preview frame (still image) with no sign-up; video generation uses paid credits.",
+      "free_type": "permanent",
+      "limits": "1 free daily 1K preview frame (still image, no sign-up); 480p and 720p HD video uses paid credits; packs from $9.90 (180 cr)",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-29",
+      "notes": "Free daily 1K preview frame: no sign-in or card. Paid Fast Lane renders 480p (5s-15s, 24-30 cr) and 720p HD (4s-12s, 36-41 cr). Independent studio; packs do not buy a Grok subscription or official API balance. Submitted by the team; editorial, unaffiliated.",
+      "evidence": [
+        {
+          "url": "https://grokvideo.app/",
+          "quote": "1 Free Daily 1K Preview Frame (still image, no sign-up; video generation requires credits)",
+          "note": "Official homepage hero copy.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://grokvideo.app/",
+          "quote": "Studio Capabilities: 1 Free 1K HD Preview Frame daily (no sign-in)",
+          "note": "Homepage capabilities list.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://grokvideo.app/pricing",
+          "quote": "GrokVideo is an independent web studio with its own prepaid credits. These packs do not purchase a Grok subscription or official API balance.",
+          "note": "Pricing page; Starter Pack is $9.90 for 180 credits.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://grokvideo.app/privacy-policy",
+          "quote": "We do not sell personal data. We do not use your uploaded photos to train models. We do not publish your generations anywhere; nothing you make is visible to other visitors.",
+          "note": "Privacy policy; prompts and uploaded photos are sent to a third-party AI model provider.",
+          "checked": "2026-12-29"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/grokvideo/"
+    },
+    {
+      "id": "nene-video",
+      "name": "NENE Video",
+      "category": "video",
+      "url": "https://nene.video/",
+      "signup_url": "https://nene.video/",
+      "summary": "Browser-based 60fps AI motion graphics studio with unlimited 0-credit templates and Quick Edit, plus a keyless remote MCP server.",
+      "free_type": "permanent",
+      "limits": "1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; MCP preview image 3/hr per IP; packs from $9.90",
+      "access": [
+        "web",
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-29",
+      "notes": "Free preview and local Quick Edit need no login. Remote MCP at https://mcp.nene.video/mcp is keyless and read-only (preview image 3/hr per IP). One-time packs from $9.90 (150 cr, never expire). Submitted by the NENE team; this listing is editorial and unaffiliated.",
+      "evidence": [
+        {
+          "url": "https://nene.video/llms.txt",
+          "quote": "1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit.",
+          "note": "Official free preview description (0 cr, no login).",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://nene.video/llms.txt",
+          "quote": "No Sign-Up · No Credit Card · No Subscription.",
+          "note": "Header summary of access requirements.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://mcp.nene.video/mcp",
+          "quote": "\"auth\":\"none\",\"readOnly\":true",
+          "note": "MCP discovery response; the free preview image tool is rate-limited to 3/hr per IP.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://nene.video/privacy-policy",
+          "quote": "We do not sell personal data and we do not use your inputs to train AI models.",
+          "note": "Privacy policy data-use statement.",
+          "checked": "2026-12-29"
+        },
+        {
+          "url": "https://nene.video/privacy-policy",
+          "quote": "Uploaded photos are used only for generation and deleted within 24 hours.",
+          "note": "Privacy policy retention statement.",
+          "checked": "2026-12-29"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nene-video/"
     },
     {
       "id": "videotranslator",
