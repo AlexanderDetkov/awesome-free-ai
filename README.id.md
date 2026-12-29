@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-29
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
 309  layanan, semuanya bersumber
-288  diverifikasi manusia
+287  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -136,7 +136,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Kilo Gateway](https://awesome-free-ai.yanstd.dev/s/kilo-gateway/) | Kumpulan model gratis lewat Kilo Gateway, dengan router Auto Free antar model gratis. | tidak dipublikasikan | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
 | [KiosAPI](https://awesome-free-ai.yanstd.dev/s/kiosapi/) | OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day. | 50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [KRAFTON Raon](https://awesome-free-ai.yanstd.dev/s/krafton-raon/) | API LLM Raon dari KRAFTON gratis sementara; termasuk SDK, dokumentasi, dan playground. | Not published; free for a limited time; per-user token/request limits may apply | belum diketahui |  |  | 2026-12-18 |
-| [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Gateway LLM Turki dengan katalog model gratis; batas tidak dipublikasikan. | Not published; free models listed in the catalog | belum diketahui | format OpenAI | file impor | 2026-12-29 |
+| [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Gateway LLM Turki dengan katalog model gratis; batas tidak dipublikasikan. | Not published; free models listed in the catalog | belum diketahui | format OpenAI | file impor | 2026-12-26 |
 | [MegaNova](https://awesome-free-ai.yanstd.dev/s/meganova/) | Akses gratis Tier 1 ke model hosted yang lebih kecil tanpa kartu kredit. | Tier 1 free; models under 100B; free daily quota, amount not published | tanpa kartu | format OpenAI | file impor | 2026-12-19 |
 | [MegaSeek](https://awesome-free-ai.yanstd.dev/s/megaseek/) | OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash. | 100M tokens/day; 10 RPM; 3 concurrent; 200K context | tanpa kartu | format OpenAI | file impor | 2026-12-22 |
 | [Merkium](https://awesome-free-ai.yanstd.dev/s/merkium/) | Charon dan Neptune gratis; tanpa kartu kredit atau langkah billing. | 30 requests/minute per API key; Charon and Neptune are free | tanpa kartu | format OpenAI | file impor | 2026-12-18 |
@@ -445,7 +445,7 @@ Tool gratis untuk menjalankan model terbuka di mesin sendiri. 11 layanan. 11 div
 
 ## Agent dan otomasi
 
-Builder open-source untuk agent dan alur kerja AI. 26 layanan. 24 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
+Builder open-source untuk agent dan alur kerja AI. 26 layanan. 23 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -455,7 +455,6 @@ Builder open-source untuk agent dan alur kerja AI. 26 layanan. 24 diverifikasi m
 | [Browser Use](https://awesome-free-ai.yanstd.dev/s/browser-use/) | Open-source library that lets AI agents control a browser. | MIT | 2026-12-16 |
 | [Browserbase](https://awesome-free-ai.yanstd.dev/s/browserbase/) | Paket gratis: tiga browser bersamaan, satu jam browser, dan 1.000 panggilan search/fetch. |  | 2026-12-18 |
 | [CrewAI](https://awesome-free-ai.yanstd.dev/s/crewai/) | Framework for multi-agent orchestration. | MIT | 2026-12-16 |
-| [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [Exa](https://awesome-free-ai.yanstd.dev/s/exa/) | Paket Starter gratis: kredit $10/bulan plus bonus $10 sekali. |  | 2026-12-18 |
 | [Firecrawl](https://awesome-free-ai.yanstd.dev/s/firecrawl/) | Paket gratis: 1.000 halaman atau 500 pencarian/bulan, dua permintaan bersamaan. |  | 2026-12-26 |
 | [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/) | Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. | CC-BY-4.0 | 2026-12-20 |
@@ -473,6 +472,7 @@ Builder open-source untuk agent dan alur kerja AI. 26 layanan. 24 diverifikasi m
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
+| [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | belum |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | belum |
 
