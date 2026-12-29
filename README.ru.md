@@ -34,11 +34,11 @@ AWESOME FREE AI                           2026-12-29
   6  GPU и ноутбуки                            $0.00
  16  Программы кредитов                        $0.00
  11  Запуск моделей локально                   $0.00
- 26  Агенты и автоматизация                    $0.00
+ 27  Агенты и автоматизация                    $0.00
   7  Хостинг ИИ-приложений                     $0.00
  10  Шлюзы и роутеры                           $0.00
 ----------------------------------------------------
-309  сервисов, у каждого есть источник
+310  сервисов, у каждого есть источник
 287  проверено человеком
 ИТОГО                                          $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-29
 
 ## Искать на сайте
 
-На [сайте](https://awesome-free-ai.yanstd.dev/) все 309 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
+На [сайте](https://awesome-free-ai.yanstd.dev/) все 310 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Поиск video на сайте Awesome Free AI и открытие категории агентов для кода" width="100%"></a>
 
@@ -445,7 +445,7 @@ API эмбеддингов и реранжирования, а также бес
 
 ## Агенты и автоматизация
 
-Открытые инструменты для сборки агентов и ИИ-процессов. 26 сервисов. 23 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/agents/).
+Открытые инструменты для сборки агентов и ИИ-процессов. 27 сервисов. 23 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Сервис | Что бесплатно | Лицензия | Проверено |
 | --- | --- | --- | --- |
@@ -475,6 +475,7 @@ API эмбеддингов и реранжирования, а также бес
 | [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | ещё нет |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | ещё нет |
+| [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/) | Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. |  | ещё нет |
 
 <a id="hosting"></a>
 

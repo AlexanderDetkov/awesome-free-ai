@@ -34,11 +34,11 @@ AWESOME FREE AI                           2026-12-29
   6  GPUs und Notebooks                        $0.00
  16  Credit-Programme                          $0.00
  11  Modelle lokal ausführen                   $0.00
- 26  Agenten und Automatisierung               $0.00
+ 27  Agenten und Automatisierung               $0.00
   7  KI-Apps hosten                            $0.00
  10  Gateways und Router                       $0.00
 ----------------------------------------------------
-309  Dienste, jeder mit Quelle
+310  Dienste, jeder mit Quelle
 287  von Menschen geprüft
 GESAMT                                         $0.00
 ```
@@ -47,7 +47,7 @@ GESAMT                                         $0.00
 
 ## Auf der Website suchen
 
-Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 309 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
+Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 310 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Auf der Awesome-Free-AI-Website nach Video suchen und die Kategorie Coding-Agenten öffnen" width="100%"></a>
 
@@ -445,7 +445,7 @@ Kostenlose Tools, um offene Modelle auf dem eigenen Rechner auszuführen. 11 Die
 
 ## Agenten und Automatisierung
 
-Open-Source-Baukästen für Agenten und KI-Workflows. 26 Dienste. 23 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/agents/).
+Open-Source-Baukästen für Agenten und KI-Workflows. 27 Dienste. 23 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Dienst | Was kostenlos ist | Lizenz | Geprüft |
 | --- | --- | --- | --- |
@@ -475,6 +475,7 @@ Open-Source-Baukästen für Agenten und KI-Workflows. 26 Dienste. 23 von Mensche
 | [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | noch nicht |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | noch nicht |
+| [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/) | Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. |  | noch nicht |
 
 <a id="hosting"></a>
 

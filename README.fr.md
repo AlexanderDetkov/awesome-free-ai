@@ -34,11 +34,11 @@ AWESOME FREE AI                           2026-12-29
   6  GPU et notebooks                          $0.00
  16  Programmes de crédits                     $0.00
  11  Exécuter des modèles en local             $0.00
- 26  Agents et automatisation                  $0.00
+ 27  Agents et automatisation                  $0.00
   7  Héberger des apps IA                      $0.00
  10  Passerelles et routeurs                   $0.00
 ----------------------------------------------------
-309  services, chacun avec une source
+310  services, chacun avec une source
 287  vérifiés par une personne
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Chercher sur le site
 
-Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 309 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
+Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 310 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Recherche de « video » sur le site Awesome Free AI, puis ouverture de la catégorie agents de code" width="100%"></a>
 
@@ -445,7 +445,7 @@ Outils gratuits pour exécuter des modèles ouverts sur votre machine. 11 servic
 
 ## Agents et automatisation
 
-Outils open source pour créer des agents et des workflows IA. 26 services. 23 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/agents/).
+Outils open source pour créer des agents et des workflows IA. 27 services. 23 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Service | Ce qui est gratuit | Licence | Vérifié |
 | --- | --- | --- | --- |
@@ -475,6 +475,7 @@ Outils open source pour créer des agents et des workflows IA. 26 services. 23 v
 | [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | pas encore |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | pas encore |
+| [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/) | Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. |  | pas encore |
 
 <a id="hosting"></a>
 

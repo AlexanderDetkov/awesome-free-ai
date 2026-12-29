@@ -34,11 +34,11 @@ AWESOME FREE AI                           2026-12-29
   6  GPU और नोटबुक                              $0.00
  16  क्रेडिट कार्यक्रम                             $0.00
  11  मॉडल लोकल चलाएँ                            $0.00
- 26  एजेंट और ऑटोमेशन                             $0.00
+ 27  एजेंट और ऑटोमेशन                             $0.00
   7  AI ऐप होस्ट करें                             $0.00
  10  गेटवे और राउटर                              $0.00
 ----------------------------------------------------
-309  सेवाएँ, हर एक स्रोत के साथ
+310  सेवाएँ, हर एक स्रोत के साथ
 287  इंसान द्वारा सत्यापित
 कुल                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-29
 
 ## वेबसाइट पर खोजें
 
-[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 309 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
+[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 310 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI वेबसाइट पर video खोजना, फिर कोडिंग एजेंट श्रेणी खोलना" width="100%"></a>
 
@@ -445,7 +445,7 @@ npm install -g 9routerx && 9routerx
 
 ## एजेंट और ऑटोमेशन
 
-एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 26 सेवाएँ. 23 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
+एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 27 सेवाएँ. 23 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | सेवा | क्या मुफ़्त है | लाइसेंस | जाँचा |
 | --- | --- | --- | --- |
@@ -475,6 +475,7 @@ npm install -g 9routerx && 9routerx
 | [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Apache-2.0 | 2026-12-29 |
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | अभी नहीं |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | अभी नहीं |
+| [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/) | Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. |  | अभी नहीं |
 
 <a id="hosting"></a>
 
